@@ -427,6 +427,14 @@ export default async function ({ message, type: messagesType }, hisoka) {
                         if (typeof handleReactAddAuto === 'function') await handleReactAddAuto({ hisoka, m, loadConfig, getMediaTypeFromMessage });
                 } catch (_) {}
 
+                // ── AntiSticker (bila config antisticker aktif) ──
+                // Hapus stiker yang masuk: di grup hanya bila bot admin (cek realtime),
+                // di private tidak bisa dihapus (aturan WhatsApp) — hook hanya log.
+                try {
+                        const { handleAntiSticker } = await importLazy(path.resolve('./SEMUA_FITUR/group/antisticker-cmd.js'));
+                        if (typeof handleAntiSticker === 'function') await handleAntiSticker({ hisoka, m, loadConfig, getMediaTypeFromMessage, downloadMediaMessage });
+                } catch (_) {}
+
                 // Pesan channel tetap diblokir, kecuali command cekjidch yang memang
                 // dipakai untuk membaca JID channel tempat command tersebut dikirim.
                 if (m.from?.endsWith('@newsletter') && m.command !== 'cekjidch') return;
@@ -980,6 +988,8 @@ export default async function ({ message, type: messagesType }, hisoka) {
                         if (await handleAliasCallbacks({ hisoka, m, tolak, logCommand, loadConfig, saveConfig })) return;
                         const { handleReactAddAutoCallbacks } = await importLazy(path.resolve('./SEMUA_FITUR/media/reactstiker-cmd.js'));
                         if (await handleReactAddAutoCallbacks({ hisoka, m, tolak, logCommand, loadConfig, saveConfig })) return;
+                        const { handleAntiStickerCallbacks } = await importLazy(path.resolve('./SEMUA_FITUR/group/antisticker-cmd.js'));
+                        if (await handleAntiStickerCallbacks({ hisoka, m, tolak, logCommand, loadConfig, saveConfig })) return;
                 }
 
                 // ── Handle pending hentaidad confirm (Lanjutkan/Tidak) → hentaidad.js ──

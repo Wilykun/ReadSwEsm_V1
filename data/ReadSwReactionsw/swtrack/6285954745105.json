@@ -1,14 +1,14 @@
 {
-  "AC14BEBFB1109A428635EF6232C7040B": {
-    "id": "AC14BEBFB1109A428635EF6232C7040B",
+  "AC21B49EE9A92FEB33FE3472C443FF96": {
+    "id": "AC21B49EE9A92FEB33FE3472C443FF96",
     "sender": "6285954745105@s.whatsapp.net",
     "name": "Airlangga Satria Pratama",
     "type": "videoMessage",
-    "arrivedAt": "2026-11-25T11:48:53.935Z",
+    "arrivedAt": "2026-11-27T10:32:21.982Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🐬",
+    "emoji": "🐳",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285954745105",
@@ -17,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285954745105@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC14BEBFB1109A428635EF6232C7040B",
+      "id": "AC21B49EE9A92FEB33FE3472C443FF96",
       "participant": "145436467830940@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-25T11:49:02.969Z",
+    "updatedAt": "2026-11-27T10:32:30.948Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285954745105@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC14BEBFB1109A428635EF6232C7040B",
+        "id": "AC21B49EE9A92FEB33FE3472C443FF96",
         "participant": "145436467830940@lid",
         "addressingMode": "lid"
       },
@@ -35,11 +35,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285954745105@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC14BEBFB1109A428635EF6232C7040B",
+        "id": "AC21B49EE9A92FEB33FE3472C443FF96",
         "participant": "6285954745105@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-25T11:49:02.968Z"
+    "processedAt": "2026-11-27T10:32:30.948Z"
   }
 }

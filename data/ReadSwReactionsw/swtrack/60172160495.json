@@ -1,10 +1,10 @@
 {
-  "AC11A04C280E68D491BAB3F533BC50D2": {
-    "id": "AC11A04C280E68D491BAB3F533BC50D2",
+  "AC681F599C4B2979922DB9E5422AAFF5": {
+    "id": "AC681F599C4B2979922DB9E5422AAFF5",
     "sender": "60172160495@s.whatsapp.net",
     "name": "AldySensei",
     "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:14:50.311Z",
+    "arrivedAt": "2026-11-28T13:17:30.549Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
@@ -16,17 +16,17 @@
     "messageKey": {
       "remoteJid": "status@broadcast",
       "fromMe": false,
-      "id": "AC11A04C280E68D491BAB3F533BC50D2",
+      "id": "AC681F599C4B2979922DB9E5422AAFF5",
       "participant": "67066115670033@lid",
       "participantUsername": "aldysensei",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-27T08:29:56.670Z",
+    "updatedAt": "2026-11-28T13:17:41.056Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "fromMe": false,
-        "id": "AC11A04C280E68D491BAB3F533BC50D2",
+        "id": "AC681F599C4B2979922DB9E5422AAFF5",
         "participant": "67066115670033@lid",
         "participantUsername": "aldysensei",
         "addressingMode": "lid"
@@ -34,14 +34,98 @@
       {
         "remoteJid": "status@broadcast",
         "fromMe": false,
-        "id": "AC11A04C280E68D491BAB3F533BC50D2",
+        "id": "AC681F599C4B2979922DB9E5422AAFF5",
         "participant": "60172160495@s.whatsapp.net",
         "participantUsername": "aldysensei",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-27T08:15:08.034Z",
-    "retriedOnStartup": true,
-    "retriedAt": "2026-11-27T08:29:56.670Z"
+    "processedAt": "2026-11-28T13:17:41.056Z"
+  },
+  "ACC6CC528C694A5E7A3047542E70D5A3": {
+    "id": "ACC6CC528C694A5E7A3047542E70D5A3",
+    "sender": "60172160495@s.whatsapp.net",
+    "name": "AldySensei",
+    "type": "videoMessage",
+    "arrivedAt": "2026-11-29T04:41:17.498Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🐠",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "60172160495",
+    "resolvedPn": "60172160495@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "fromMe": false,
+      "id": "ACC6CC528C694A5E7A3047542E70D5A3",
+      "participant": "67066115670033@lid",
+      "participantUsername": "aldysensei",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-11-29T04:41:19.713Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "fromMe": false,
+        "id": "ACC6CC528C694A5E7A3047542E70D5A3",
+        "participant": "67066115670033@lid",
+        "participantUsername": "aldysensei",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "fromMe": false,
+        "id": "ACC6CC528C694A5E7A3047542E70D5A3",
+        "participant": "60172160495@s.whatsapp.net",
+        "participantUsername": "aldysensei",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-11-29T04:41:19.713Z"
+  },
+  "AC487B4EFD8D2FF31DC9686333FE7D3C": {
+    "id": "AC487B4EFD8D2FF31DC9686333FE7D3C",
+    "sender": "60172160495@s.whatsapp.net",
+    "name": "AldySensei",
+    "type": "videoMessage",
+    "arrivedAt": "2026-11-29T11:23:29.013Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🦈",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "60172160495",
+    "resolvedPn": "60172160495@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "fromMe": false,
+      "id": "AC487B4EFD8D2FF31DC9686333FE7D3C",
+      "participant": "67066115670033@lid",
+      "participantUsername": "aldysensei",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-11-29T11:23:40.352Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "fromMe": false,
+        "id": "AC487B4EFD8D2FF31DC9686333FE7D3C",
+        "participant": "67066115670033@lid",
+        "participantUsername": "aldysensei",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "fromMe": false,
+        "id": "AC487B4EFD8D2FF31DC9686333FE7D3C",
+        "participant": "60172160495@s.whatsapp.net",
+        "participantUsername": "aldysensei",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-11-29T11:23:40.351Z"
   }
 }

@@ -54,48 +54,48 @@
     },
     "dilihat": {
       "120363407772408064@newsletter": {
-        "terakhirPost": 1795771104000,
-        "jumlahPost": 102
+        "terakhirPost": 1796014930000,
+        "jumlahPost": 162
       },
       "120363427810079465@newsletter": {
         "terakhirPost": 1794412274000,
         "jumlahPost": 38
       },
       "120363422614794709@newsletter": {
-        "terakhirPost": 1795736140000,
-        "jumlahPost": 78
+        "terakhirPost": 1795997402000,
+        "jumlahPost": 124
       },
       "120363311886084441@newsletter": {
         "terakhirPost": 1794410641000,
         "jumlahPost": 1
       },
       "120363380388430434@newsletter": {
-        "terakhirPost": 1795768488000,
-        "jumlahPost": 130
+        "terakhirPost": 1796016709000,
+        "jumlahPost": 201
       },
       "120363408975923153@newsletter": {
-        "terakhirPost": 1795766378000,
-        "jumlahPost": 17
+        "terakhirPost": 1795958707000,
+        "jumlahPost": 19
       },
       "120363400911374213@newsletter": {
-        "terakhirPost": 1795763817000,
-        "jumlahPost": 45
+        "terakhirPost": 1796021835000,
+        "jumlahPost": 78
       },
       "120363425281725693@newsletter": {
-        "terakhirPost": 1795768429000,
-        "jumlahPost": 40
+        "terakhirPost": 1795958454000,
+        "jumlahPost": 107
       },
       "120363312297133690@newsletter": {
-        "terakhirPost": 1795760394000,
-        "jumlahPost": 21
+        "terakhirPost": 1796024870000,
+        "jumlahPost": 34
       },
       "120363399226798445@newsletter": {
         "terakhirPost": 1795656846000,
         "jumlahPost": 7
       },
       "120363408668270262@newsletter": {
-        "terakhirPost": 1795656125000,
-        "jumlahPost": 14
+        "terakhirPost": 1795969436000,
+        "jumlahPost": 22
       },
       "120363427659235345@newsletter": {
         "terakhirPost": 1795675190000,
@@ -106,36 +106,36 @@
         "jumlahPost": 5
       },
       "120363404713362611@newsletter": {
-        "terakhirPost": 1795603469000,
-        "jumlahPost": 7
+        "terakhirPost": 1795938884000,
+        "jumlahPost": 20
       },
       "120363362233410904@newsletter": {
         "terakhirPost": 1795672655000,
         "jumlahPost": 8
       },
       "120363426504310215@newsletter": {
-        "terakhirPost": 1795766372000,
-        "jumlahPost": 15
+        "terakhirPost": 1796020150000,
+        "jumlahPost": 61
       },
       "120363427226572683@newsletter": {
         "terakhirPost": 1794572118000,
         "jumlahPost": 1
       },
       "120363420385250482@newsletter": {
-        "terakhirPost": 1795766717000,
-        "jumlahPost": 15
+        "terakhirPost": 1795958502000,
+        "jumlahPost": 19
       },
       "120363407749680764@newsletter": {
-        "terakhirPost": 1795711116000,
-        "jumlahPost": 4
+        "terakhirPost": 1796013936000,
+        "jumlahPost": 10
       },
       "120363423707467155@newsletter": {
         "terakhirPost": 1795306102000,
         "jumlahPost": 2
       },
       "120363415378917362@newsletter": {
-        "terakhirPost": 1795766355000,
-        "jumlahPost": 3
+        "terakhirPost": 1795958714000,
+        "jumlahPost": 4
       },
       "120363421092816069@newsletter": {
         "terakhirPost": 1795541455000,
@@ -143,6 +143,10 @@
       },
       "120363423286058962@newsletter": {
         "terakhirPost": 1795478278000,
+        "jumlahPost": 1
+      },
+      "120363416755002041@newsletter": {
+        "terakhirPost": 1795925713000,
         "jumlahPost": 1
       }
     }
@@ -397,7 +401,12 @@
   "reacts": {
     "addAuto": {
       "enabled": true,
-      "sejak": 1795771720156
+      "sejak": 1795941871407
     }
+  },
+  "antisticker": {
+    "enabled": false,
+    "mode": "semua",
+    "sejak": 1795793067535
   }
 }

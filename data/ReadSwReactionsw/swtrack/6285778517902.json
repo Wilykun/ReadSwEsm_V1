@@ -1,14 +1,14 @@
 {
-  "3EB08BDFC899DEC5F599E7": {
-    "id": "3EB08BDFC899DEC5F599E7",
+  "ACE0D7EE48EBCBEF278EFC3F3FAA9DEF": {
+    "id": "ACE0D7EE48EBCBEF278EFC3F3FAA9DEF",
     "sender": "6285778517902@s.whatsapp.net",
     "name": "Stephanie Floriska",
-    "type": "conversation",
-    "arrivedAt": "2026-11-20T06:56:25.539Z",
+    "type": "imageMessage",
+    "arrivedAt": "2026-11-28T04:34:43.247Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🐳",
+    "emoji": "🐡",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285778517902",
@@ -17,13 +17,29 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285778517902@s.whatsapp.net",
       "fromMe": false,
-      "id": "3EB08BDFC899DEC5F599E7",
+      "id": "ACE0D7EE48EBCBEF278EFC3F3FAA9DEF",
       "participant": "178701056626923@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-20T07:07:03.087Z",
-    "processedAt": "2026-11-20T07:07:03.087Z",
-    "retriedOnStartup": true,
-    "retriedAt": "2026-11-20T07:07:03.087Z"
+    "updatedAt": "2026-11-28T04:34:56.678Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285778517902@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACE0D7EE48EBCBEF278EFC3F3FAA9DEF",
+        "participant": "178701056626923@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285778517902@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACE0D7EE48EBCBEF278EFC3F3FAA9DEF",
+        "participant": "6285778517902@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-11-28T04:34:56.678Z"
   }
 }

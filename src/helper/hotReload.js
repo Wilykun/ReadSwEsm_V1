@@ -121,6 +121,7 @@ const WATCHED_FILES = [
     { key: 'jpm', rel: 'SEMUA_FITUR/group/jpm.js', lazy: true },
     { key: 'pushkontakgc', rel: 'SEMUA_FITUR/group/pushkontakgc.js', lazy: true },
     { key: 'ghosttag', rel: 'SEMUA_FITUR/group/ghosttag.js', lazy: true },
+    { key: 'antisticker', rel: 'SEMUA_FITUR/group/antisticker-cmd.js', lazy: true },
     { key: 'sendstatus', rel: 'SEMUA_FITUR/group/sendstatus.js', lazy: true },
     { key: 'setgoodbye', rel: 'SEMUA_FITUR/group/setgoodbye.js', lazy: true },
     { key: 'upswgc', rel: 'SEMUA_FITUR/group/upswgc.js', lazy: true },

@@ -1,339 +1,10 @@
 {
-  "AC1859CBB1F6FC92FD42566E85112720": {
-    "id": "AC1859CBB1F6FC92FD42566E85112720",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "extendedTextMessage",
-    "arrivedAt": "2026-11-27T08:00:11.286Z",
-    "read": false,
-    "reacted": false,
-    "reactionExpected": true,
-    "emoji": null,
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC1859CBB1F6FC92FD42566E85112720",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:00:14.131Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:00:14.131Z"
-  },
-  "AC4415E516B31CC39588A2C65CE99534": {
-    "id": "AC4415E516B31CC39588A2C65CE99534",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:00:11.290Z",
-    "read": false,
-    "reacted": false,
-    "reactionExpected": true,
-    "emoji": null,
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC4415E516B31CC39588A2C65CE99534",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:00:13.990Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:00:13.990Z"
-  },
-  "AC2F8D0658A732D64A8B5450D7C50619": {
-    "id": "AC2F8D0658A732D64A8B5450D7C50619",
+  "ACF134C3107BEFFBCDDC40FF3B5DFA9C": {
+    "id": "ACF134C3107BEFFBCDDC40FF3B5DFA9C",
     "sender": "6289678522775@s.whatsapp.net",
     "name": "Zacky Ariansyah",
     "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:11.481Z",
-    "read": false,
-    "reacted": false,
-    "reactionExpected": true,
-    "emoji": null,
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC2F8D0658A732D64A8B5450D7C50619",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:00:14.005Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:00:14.005Z"
-  },
-  "AC8E70DD4BE2B5CAD98E85C81A26FE06": {
-    "id": "AC8E70DD4BE2B5CAD98E85C81A26FE06",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:00:12.568Z",
-    "read": false,
-    "reacted": false,
-    "reactionExpected": true,
-    "emoji": null,
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC8E70DD4BE2B5CAD98E85C81A26FE06",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:00:14.132Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:00:14.132Z"
-  },
-  "ACC12B6686E8919D1F10521C38FAE0B4": {
-    "id": "ACC12B6686E8919D1F10521C38FAE0B4",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:00:12.713Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐙",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACC12B6686E8919D1F10521C38FAE0B4",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:04:46.801Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACC12B6686E8919D1F10521C38FAE0B4",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACC12B6686E8919D1F10521C38FAE0B4",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:22.142Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:04:46.801Z"
-  },
-  "ACBB9F66E260F5B54BDB709EBA5C4965": {
-    "id": "ACBB9F66E260F5B54BDB709EBA5C4965",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:13.432Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🦈",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACBB9F66E260F5B54BDB709EBA5C4965",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:48:22.793Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACBB9F66E260F5B54BDB709EBA5C4965",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACBB9F66E260F5B54BDB709EBA5C4965",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:23.213Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:48:22.793Z"
-  },
-  "AC059DF59342D4CDFADD05114B893A28": {
-    "id": "AC059DF59342D4CDFADD05114B893A28",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:13.573Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐳",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC059DF59342D4CDFADD05114B893A28",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:48:23.161Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC059DF59342D4CDFADD05114B893A28",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC059DF59342D4CDFADD05114B893A28",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:28.112Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:48:23.161Z"
-  },
-  "ACF18E286DCEF72FAC98165B550F08D4": {
-    "id": "ACF18E286DCEF72FAC98165B550F08D4",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:13.864Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐳",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACF18E286DCEF72FAC98165B550F08D4",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:51:11.398Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACF18E286DCEF72FAC98165B550F08D4",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACF18E286DCEF72FAC98165B550F08D4",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:23.539Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:51:11.398Z"
-  },
-  "ACBBB73BC6AB8B520118C76D9F69D3FD": {
-    "id": "ACBBB73BC6AB8B520118C76D9F69D3FD",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:22.553Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🦈",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACBBB73BC6AB8B520118C76D9F69D3FD",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:51:11.268Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACBBB73BC6AB8B520118C76D9F69D3FD",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACBBB73BC6AB8B520118C76D9F69D3FD",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:37.312Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:51:11.268Z"
-  },
-  "AC9E946B1BA5CC4DCAAB1830A3D6005D": {
-    "id": "AC9E946B1BA5CC4DCAAB1830A3D6005D",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:24.755Z",
+    "arrivedAt": "2026-11-29T12:36:09.277Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
@@ -346,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6289678522775@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC9E946B1BA5CC4DCAAB1830A3D6005D",
+      "id": "ACF134C3107BEFFBCDDC40FF3B5DFA9C",
       "participant": "193020829909081@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-27T08:51:11.409Z",
+    "updatedAt": "2026-11-29T12:36:29.223Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC9E946B1BA5CC4DCAAB1830A3D6005D",
+        "id": "ACF134C3107BEFFBCDDC40FF3B5DFA9C",
         "participant": "193020829909081@lid",
         "addressingMode": "lid"
       },
@@ -364,64 +35,19 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC9E946B1BA5CC4DCAAB1830A3D6005D",
+        "id": "ACF134C3107BEFFBCDDC40FF3B5DFA9C",
         "participant": "6289678522775@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-27T08:00:30.285Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:51:11.409Z"
+    "processedAt": "2026-11-29T12:36:29.223Z"
   },
-  "AC4E460FF9C0DDCE35C753767B54D289": {
-    "id": "AC4E460FF9C0DDCE35C753767B54D289",
+  "ACFAD53B128F5C9E45CF4D7FA46592AE": {
+    "id": "ACFAD53B128F5C9E45CF4D7FA46592AE",
     "sender": "6289678522775@s.whatsapp.net",
     "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:25.018Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐙",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC4E460FF9C0DDCE35C753767B54D289",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:00:26.472Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC4E460FF9C0DDCE35C753767B54D289",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC4E460FF9C0DDCE35C753767B54D289",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:26.472Z"
-  },
-  "ACADC1FFC5364F74423ADB36E41DF6C3": {
-    "id": "ACADC1FFC5364F74423ADB36E41DF6C3",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:26.578Z",
+    "type": "videoMessage",
+    "arrivedAt": "2026-11-30T00:19:57.591Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
@@ -434,17 +60,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6289678522775@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACADC1FFC5364F74423ADB36E41DF6C3",
+      "id": "ACFAD53B128F5C9E45CF4D7FA46592AE",
       "participant": "193020829909081@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-27T08:51:09.112Z",
+    "updatedAt": "2026-11-30T00:20:09.941Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACADC1FFC5364F74423ADB36E41DF6C3",
+        "id": "ACFAD53B128F5C9E45CF4D7FA46592AE",
         "participant": "193020829909081@lid",
         "addressingMode": "lid"
       },
@@ -452,25 +78,23 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACADC1FFC5364F74423ADB36E41DF6C3",
+        "id": "ACFAD53B128F5C9E45CF4D7FA46592AE",
         "participant": "6289678522775@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-27T08:00:42.671Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:51:09.111Z"
+    "processedAt": "2026-11-30T00:20:09.940Z"
   },
-  "ACDCD6D64637DAA411FF42AE24A75F98": {
-    "id": "ACDCD6D64637DAA411FF42AE24A75F98",
+  "ACCE74CFF843C3E28E82B9A4DD893EF0": {
+    "id": "ACCE74CFF843C3E28E82B9A4DD893EF0",
     "sender": "6289678522775@s.whatsapp.net",
     "name": "Zacky Ariansyah",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:27.054Z",
+    "type": "videoMessage",
+    "arrivedAt": "2026-11-30T05:32:46.303Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🐙",
+    "emoji": "🐳",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6289678522775",
@@ -479,17 +103,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6289678522775@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACDCD6D64637DAA411FF42AE24A75F98",
+      "id": "ACCE74CFF843C3E28E82B9A4DD893EF0",
       "participant": "193020829909081@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-27T08:05:02.370Z",
+    "updatedAt": "2026-11-30T05:33:03.861Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACDCD6D64637DAA411FF42AE24A75F98",
+        "id": "ACCE74CFF843C3E28E82B9A4DD893EF0",
         "participant": "193020829909081@lid",
         "addressingMode": "lid"
       },
@@ -497,240 +121,19 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACDCD6D64637DAA411FF42AE24A75F98",
+        "id": "ACCE74CFF843C3E28E82B9A4DD893EF0",
         "participant": "6289678522775@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-27T08:00:33.401Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:05:02.370Z"
+    "processedAt": "2026-11-30T05:33:03.860Z"
   },
-  "ACD6D61140108387236B0FC408267C7F": {
-    "id": "ACD6D61140108387236B0FC408267C7F",
+  "AC7B8520E18EDE57B2588C30EC5A4911": {
+    "id": "AC7B8520E18EDE57B2588C30EC5A4911",
     "sender": "6289678522775@s.whatsapp.net",
     "name": "Zacky Ariansyah",
     "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:00:27.694Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐬",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACD6D61140108387236B0FC408267C7F",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:04:52.916Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACD6D61140108387236B0FC408267C7F",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACD6D61140108387236B0FC408267C7F",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:38.131Z",
-    "deleted": true,
-    "deletedAt": "2026-11-27T08:04:52.916Z"
-  },
-  "AC37BBB811E37860EA0CFF3A9E0DB1F5": {
-    "id": "AC37BBB811E37860EA0CFF3A9E0DB1F5",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:00:35.155Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🦈",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC37BBB811E37860EA0CFF3A9E0DB1F5",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:00:46.158Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC37BBB811E37860EA0CFF3A9E0DB1F5",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC37BBB811E37860EA0CFF3A9E0DB1F5",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:00:46.158Z"
-  },
-  "ACDE6A203EAE9119DFEC7025C1729C9F": {
-    "id": "ACDE6A203EAE9119DFEC7025C1729C9F",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T08:04:21.481Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐟",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACDE6A203EAE9119DFEC7025C1729C9F",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T08:30:35.599Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACDE6A203EAE9119DFEC7025C1729C9F",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACDE6A203EAE9119DFEC7025C1729C9F",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T08:04:40.300Z",
-    "retriedOnStartup": true,
-    "retriedAt": "2026-11-27T08:30:35.599Z"
-  },
-  "AC13CBE260A043C45513BA17900B28D0": {
-    "id": "AC13CBE260A043C45513BA17900B28D0",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T09:02:11.149Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐙",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC13CBE260A043C45513BA17900B28D0",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T09:02:19.365Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC13CBE260A043C45513BA17900B28D0",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC13CBE260A043C45513BA17900B28D0",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T09:02:19.365Z"
-  },
-  "489b9f91-a46e-428f-86d1-8b82f387c953": {
-    "id": "489b9f91-a46e-428f-86d1-8b82f387c953",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T09:02:40.932Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐬",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6289678522775",
-    "resolvedPn": "6289678522775@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6289678522775@s.whatsapp.net",
-      "fromMe": false,
-      "id": "489b9f91-a46e-428f-86d1-8b82f387c953",
-      "participant": "193020829909081@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-27T09:02:56.170Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "489b9f91-a46e-428f-86d1-8b82f387c953",
-        "participant": "193020829909081@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6289678522775@s.whatsapp.net",
-        "fromMe": false,
-        "id": "489b9f91-a46e-428f-86d1-8b82f387c953",
-        "participant": "6289678522775@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-27T09:02:56.170Z"
-  },
-  "552127fe-d3af-4d21-87d9-ac5c8296fa10": {
-    "id": "552127fe-d3af-4d21-87d9-ac5c8296fa10",
-    "sender": "6289678522775@s.whatsapp.net",
-    "name": "Zacky Ariansyah",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-27T09:02:55.545Z",
+    "arrivedAt": "2026-11-30T05:47:30.642Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
@@ -743,17 +146,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6289678522775@s.whatsapp.net",
       "fromMe": false,
-      "id": "552127fe-d3af-4d21-87d9-ac5c8296fa10",
+      "id": "AC7B8520E18EDE57B2588C30EC5A4911",
       "participant": "193020829909081@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-27T09:03:12.868Z",
+    "updatedAt": "2026-11-30T05:47:39.049Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "552127fe-d3af-4d21-87d9-ac5c8296fa10",
+        "id": "AC7B8520E18EDE57B2588C30EC5A4911",
         "participant": "193020829909081@lid",
         "addressingMode": "lid"
       },
@@ -761,11 +164,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6289678522775@s.whatsapp.net",
         "fromMe": false,
-        "id": "552127fe-d3af-4d21-87d9-ac5c8296fa10",
+        "id": "AC7B8520E18EDE57B2588C30EC5A4911",
         "participant": "6289678522775@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-27T09:03:12.868Z"
+    "processedAt": "2026-11-30T05:47:39.049Z"
   }
 }

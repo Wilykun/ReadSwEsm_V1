@@ -1,14 +1,14 @@
 {
-  "AC43F3B8088165DA2066D56BFC39D189": {
-    "id": "AC43F3B8088165DA2066D56BFC39D189",
+  "AC1AB37340C489759D55913339E3A3E7": {
+    "id": "AC1AB37340C489759D55913339E3A3E7",
     "sender": "6282292807007@s.whatsapp.net",
     "name": "panggil aja aldy",
     "type": "videoMessage",
-    "arrivedAt": "2026-11-17T11:01:10.862Z",
+    "arrivedAt": "2026-11-27T12:15:45.435Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🐙",
+    "emoji": "🐬",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6282292807007",
@@ -17,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6282292807007@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC43F3B8088165DA2066D56BFC39D189",
+      "id": "AC1AB37340C489759D55913339E3A3E7",
       "participant": "30344111779953@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-17T11:01:19.579Z",
+    "updatedAt": "2026-11-27T12:16:04.453Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6282292807007@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC43F3B8088165DA2066D56BFC39D189",
+        "id": "AC1AB37340C489759D55913339E3A3E7",
         "participant": "30344111779953@lid",
         "addressingMode": "lid"
       },
@@ -35,11 +35,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6282292807007@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC43F3B8088165DA2066D56BFC39D189",
+        "id": "AC1AB37340C489759D55913339E3A3E7",
         "participant": "6282292807007@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-17T11:01:19.579Z"
+    "processedAt": "2026-11-27T12:16:04.453Z"
   }
 }
