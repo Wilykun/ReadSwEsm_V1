@@ -54,48 +54,48 @@
     },
     "dilihat": {
       "120363407772408064@newsletter": {
-        "terakhirPost": 1796014930000,
-        "jumlahPost": 162
+        "terakhirPost": 1796060002000,
+        "jumlahPost": 169
       },
       "120363427810079465@newsletter": {
         "terakhirPost": 1794412274000,
         "jumlahPost": 38
       },
       "120363422614794709@newsletter": {
-        "terakhirPost": 1795997402000,
-        "jumlahPost": 124
+        "terakhirPost": 1796070694000,
+        "jumlahPost": 128
       },
       "120363311886084441@newsletter": {
         "terakhirPost": 1794410641000,
         "jumlahPost": 1
       },
       "120363380388430434@newsletter": {
-        "terakhirPost": 1796016709000,
-        "jumlahPost": 201
+        "terakhirPost": 1796060089000,
+        "jumlahPost": 240
       },
       "120363408975923153@newsletter": {
         "terakhirPost": 1795958707000,
         "jumlahPost": 19
       },
       "120363400911374213@newsletter": {
-        "terakhirPost": 1796021835000,
-        "jumlahPost": 78
+        "terakhirPost": 1796102661000,
+        "jumlahPost": 83
       },
       "120363425281725693@newsletter": {
-        "terakhirPost": 1795958454000,
-        "jumlahPost": 107
+        "terakhirPost": 1796039288000,
+        "jumlahPost": 110
       },
       "120363312297133690@newsletter": {
-        "terakhirPost": 1796024870000,
-        "jumlahPost": 34
+        "terakhirPost": 1796042150000,
+        "jumlahPost": 37
       },
       "120363399226798445@newsletter": {
         "terakhirPost": 1795656846000,
         "jumlahPost": 7
       },
       "120363408668270262@newsletter": {
-        "terakhirPost": 1795969436000,
-        "jumlahPost": 22
+        "terakhirPost": 1796077628000,
+        "jumlahPost": 31
       },
       "120363427659235345@newsletter": {
         "terakhirPost": 1795675190000,
@@ -114,8 +114,8 @@
         "jumlahPost": 8
       },
       "120363426504310215@newsletter": {
-        "terakhirPost": 1796020150000,
-        "jumlahPost": 61
+        "terakhirPost": 1796077611000,
+        "jumlahPost": 65
       },
       "120363427226572683@newsletter": {
         "terakhirPost": 1794572118000,
@@ -126,8 +126,8 @@
         "jumlahPost": 19
       },
       "120363407749680764@newsletter": {
-        "terakhirPost": 1796013936000,
-        "jumlahPost": 10
+        "terakhirPost": 1796051392000,
+        "jumlahPost": 11
       },
       "120363423707467155@newsletter": {
         "terakhirPost": 1795306102000,
@@ -216,7 +216,7 @@
       "ramCheckIntervalMs": 30000,
       "ramLogIntervalMs": 300000,
       "ramLogUsage": true,
-      "ramAutoDetect": false,
+      "ramAutoDetect": true,
       "ramAutoDetectPercent": 85,
       "diskEnabled": true,
       "diskLimitMB": 262144,

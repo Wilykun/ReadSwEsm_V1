@@ -8,7 +8,7 @@
 ════════════════════════════════════════════════════════════════════════
   FILE     : infoerror.txt
   Bot      : Wily Bot
-  Update   : 30/11/2026, 07.51.23  (realtime — diperbarui otomatis setiap ada error)
+  Update   : 30/11/2026, 21.06.34  (realtime — diperbarui otomatis setiap ada error)
 ════════════════════════════════════════════════════════════════════════
 
   RINGKASAN
@@ -23,24 +23,24 @@
 ────────────────────────────────────────────────────────────────────────
 
 ┌───────────────────────────────────────────────────────────────────────
-│  #001  —  console.error
+│  #001  —  AutoSholat
 ├┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 │  PESAN ERROR
-│  [33m[AutoReadSW] Media unavailable:[39m No media found in message
+│  [AutoSholat] Audio pakai sumber cadangan (Wikimedia Commons).
 │
 │  DETAIL
-│  Sumber      : console.error
+│  Sumber      : AutoSholat
 │  Frekuensi   : 1x (baru terjadi)
-│  Pertama     : 30/11/2026, 07.51.23
-│  Terakhir    : 30/11/2026, 07.51.23
+│  Pertama     : 30/11/2026, 21.06.34
+│  Terakhir    : 30/11/2026, 21.06.34
 │
 │  STACK TRACE (3 baris pertama)
-│  ▶  Error: [33m[AutoReadSW] Media unavailable:[39m No media found in message
+│  ▶  Error: [AutoSholat] Audio pakai sumber cadangan (Wikimedia Commons).
 │     at console.error (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/index.js:343:27)
-│     at default (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/SEMUA_FITUR/event/event.js:771:57)
+│     at Module.ambilAudioAdzan (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/SEMUA_FITUR/setting/autosholat.js?t=1793452770426.2114:427:21)
 └───────────────────────────────────────────────────────────────────────
 
 ════════════════════════════════════════════════════════════════════════
   End of Report  —  Total: 1 jenis, 1 kejadian
-  Terakhir diperbarui: 30/11/2026, 07.51.23
+  Terakhir diperbarui: 30/11/2026, 21.06.34
 ════════════════════════════════════════════════════════════════════════

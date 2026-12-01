@@ -8,7 +8,7 @@ _📅 Jumat, 23 Oktober 2026_
 🤖 *WILY BOT* — `V27.5`
 ✨ *11 Fitur Baru*
 🐛 *17 Fix Bug*
-🛠️ *4 Fix Error*
+🛠️ *5 Fix Error*
 🚀 *16 Perubahan*
 ⚠️ *1 Hapus Fitur*
 ━━━━━━━━━━━━━━━━━━━━━━
@@ -218,6 +218,11 @@ _📅 Jumat, 23 Oktober 2026_
    • Fix lanjutan (31 Okt): error `Preprocessing: Conversion failed!` — penyebabnya `--convert-thumbnails jpg` (postprocessor yt-dlp) gagal dan menggagalkan SELURUH download. Thumbnail kini diambil terpisah via `i.ytimg.com` (tak bisa gagalkan video).
    • Catatan: `play-cmd.js` di-import statis oleh message.js sehingga fix baru live setelah restart bot (hot-reload tidak menembus cache ESM statis).
 > _Hasil: `.play`, `.ytmp3`, `.ytmp4` kembali mengunduh audio/video YouTube dengan normal._
+
+5. *Koneksi Bot — Error 405 (Soket Ditutup WA Terus-Menerus)*
+   • Penyebab: bot mengambil versi WA Web dari repo Baileys (fetchLatestBaileysVersion) — Baileys 7.0.0-rc14 terakhir rilis Juli 2026, versinya mentok 2.3000.1043857760 dan mengklaim isLatest true, padahal WA Web live sudah 2.3000.10566xxxxx; WA menolak versi basi dan menutup soket dengan 405, restart pun mengambil versi basi yang sama sehingga loop tidak pernah sembuh.
+   • Fix: versi kini diambil langsung dari web.whatsapp.com/sw.js (fetchLatestWaWebVersion) tiap connect, repo Baileys hanya cadangan, dan hanya dipakai bila lebih baru dari versi bawaan; versi terakhir disimpan di data/wa-version.json sebagai cadangan; bila semua fetch gagal bot tidak start dengan versi basi (error jelas, bukan loop 405 buta).
+> _Hasil: soket ESTABLISHED tanpa 405, pairing sukses, bot ONLINE 315 commands._
 
 ━━━━━━━━━━━━━━━━━━━━━━
 🚀 *PERUBAHAN*

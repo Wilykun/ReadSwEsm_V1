@@ -54,6 +54,7 @@ import {
         areJidsSameUser,
         isLidUser,
         fetchLatestBaileysVersion,
+        fetchLatestWaWebVersion,
                 DEFAULT_CONNECTION_CONFIG,
         useMultiFileAuthState,
         jidNormalizedUser,
@@ -477,41 +478,72 @@ async function main() {
         global.__clearSesiInPlace = clearCacheInPlace;
         global.__getSesiReport = getSizeReport;
         global.__mainBotStopFlush = _stopMainFlush;
-        // Jangan biarkan request pengecekan versi Baileys menggantungkan
-        // startup bot di Pterodactyl. Beberapa network/container dapat
-        // menahan request raw.githubusercontent.com tanpa error maupun
-        // response, sehingga makeWASocket tidak pernah dibuat.
-        const _versionController = new AbortController();
+        // Versi WA Web wajib FRESH dari server WA sendiri, bukan dari repo Baileys.
+        // Bukti 1 Des 2026: fetchLatestBaileysVersion mengembalikan 2.3000.1043857760
+        // dengan isLatest true, padahal WA Web live sudah 2.3000.1056643362 — repo Baileys
+        // (rilis terakhir rc14, Jul 2026) tidak lagi diperbarui, jadi bot merasa sudah
+        // terbaru sementara WA menutup soket dengan 405 karena versinya ketinggalan.
+        // Karena itu sumber utama adalah fetchLatestWaWebVersion (baca client_revision
+        // dari web.whatsapp.com/sw.js), repo Baileys hanya cadangan, dan versi bawaan
+        // package TIDAK PERNAH dipakai diam-diam — versi basi = loop 405 selamanya.
+        // Timeout 8 detik per ronde supaya startup tidak menggantung (alasan yang sama
+        // seperti blok lama: request network bisa tertahan tanpa error maupun response).
         const _defaultBaileysVersion = DEFAULT_CONNECTION_CONFIG?.version || [2, 3000, 1043857760];
-        const _versionFetch = fetchLatestBaileysVersion({
-                signal: _versionController.signal,
-        }).catch(error => ({
-                version: _defaultBaileysVersion,
-                isLatest: false,
-                error,
-        }));
-        let _versionTimeoutTimer;
-        const _versionTimeout = new Promise(resolve => {
-                _versionTimeoutTimer = setTimeout(() => resolve({
-                        version: _defaultBaileysVersion,
-                        isLatest: false,
-                        timedOut: true,
-                }), 8000);
-        });
-        const _versionResult = await Promise.race([_versionFetch, _versionTimeout]);
-        clearTimeout(_versionTimeoutTimer);
-        _versionController.abort();
-        const version = Array.isArray(_versionResult?.version)
-                ? _versionResult.version
-                : _defaultBaileysVersion;
-        const isLatest = _versionResult?.isLatest === true;
-        if (_versionResult?.timedOut) {
-                console.warn('\x1b[33m→ Baileys version check timeout 8 detik; lanjut memakai versi bawaan package.\x1b[39m');
-        } else if (_versionResult?.error) {
-                console.warn('\x1b[33m→ Baileys version check gagal; lanjut memakai versi bawaan package:\x1b[39m', _versionResult.error?.message || _versionResult.error);
+        const _bundledBuild = Array.isArray(_defaultBaileysVersion) ? (_defaultBaileysVersion[2] || 0) : 0;
+        const _buildOf = (v) => (Array.isArray(v) ? (v[2] || 0) : 0);
+        const _waVersionFile = path.join(process.cwd(), 'data', 'wa-version.json');
+        const _bacaVersiTersimpan = () => {
+                try {
+                        const _raw = JSON.parse(fs.readFileSync(_waVersionFile, 'utf8'));
+                        return Array.isArray(_raw?.version) ? _raw.version : null;
+                } catch { return null; }
+        };
+        const _simpanVersi = (v, sumber) => {
+                try {
+                        fs.mkdirSync(path.dirname(_waVersionFile), { recursive: true });
+                        fs.writeFileSync(_waVersionFile, JSON.stringify({ version: v, sumber, fetchedAt: new Date().toISOString() }));
+                } catch {}
+        };
+        const _ambilVersiLive = async () => {
+                const _ctrl = new AbortController();
+                const _timer = setTimeout(() => _ctrl.abort(), 8000);
+                try {
+                        const [rWa, rBay] = await Promise.all([
+                                fetchLatestWaWebVersion({ signal: _ctrl.signal }).catch((error) => ({ error })),
+                                fetchLatestBaileysVersion({ signal: _ctrl.signal }).catch((error) => ({ error })),
+                        ]);
+                        const _kandidat = [];
+                        if (Array.isArray(rWa?.version)) _kandidat.push({ version: rWa.version, sumber: 'WaWeb/sw.js' });
+                        if (Array.isArray(rBay?.version)) _kandidat.push({ version: rBay.version, sumber: 'Baileys/repo' });
+                        _kandidat.sort((a, b) => _buildOf(b.version) - _buildOf(a.version));
+                        return _kandidat[0] || null;
+                } finally {
+                        clearTimeout(_timer);
+                }
+        };
+        let _terpilih = null;
+        for (let _ronde = 1; _ronde <= 3 && !_terpilih; _ronde++) {
+                const _hasil = await _ambilVersiLive();
+                if (_hasil && _buildOf(_hasil.version) > _bundledBuild) {
+                        _terpilih = _hasil;
+                } else if (_ronde < 3) {
+                        console.warn('\x1b[33m→ Cek versi WA ronde ' + _ronde + ' tidak dapat versi baru; coba lagi 5 detik...\x1b[39m');
+                        await delay(5000);
+                }
         }
-
-        console.info(`\x1b[32m→ Baileys  :\x1b[39m v${version.join('.')}${isLatest ? '' : ' (update tersedia)'}`);
+        if (!_terpilih) {
+                const _tersimpan = _bacaVersiTersimpan();
+                if (_tersimpan && _buildOf(_tersimpan) > _bundledBuild) {
+                        _terpilih = { version: _tersimpan, sumber: 'file data/wa-version.json' };
+                        console.warn('\x1b[33m→ Pakai versi WA tersimpan (fetch live gagal).\x1b[39m');
+                }
+        }
+        if (!_terpilih) {
+                throw new Error('FATAL: tidak bisa mengambil versi WA Web terbaru (sw.js + repo Baileys gagal 3 ronde, tanpa versi tersimpan). Versi bawaan package 2.3000.1043857760 SUDAH DITOLAK WA dengan 405, jadi bot tidak start dengan versi basi — periksa jaringan/proxy lalu restart.');
+        }
+        const version = _terpilih.version;
+        _simpanVersi(version, _terpilih.sumber);
+        console.info(`\x1b[32m→ Baileys  :\x1b[39m v${version.join('.')} (sumber: ${_terpilih.sumber})`);
 
         const cacheMsg = new Map();
         // ini tambahan

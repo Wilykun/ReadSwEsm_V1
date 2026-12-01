@@ -1,0 +1,45 @@
+{
+  "ACF4FE93D1F329DDFD16F11EA06A4016": {
+    "id": "ACF4FE93D1F329DDFD16F11EA06A4016",
+    "sender": "6281385846955@s.whatsapp.net",
+    "name": "VINN",
+    "type": "videoMessage",
+    "arrivedAt": "2026-11-30T16:33:51.966Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🐳",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6281385846955",
+    "resolvedPn": "6281385846955@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6281385846955@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACF4FE93D1F329DDFD16F11EA06A4016",
+      "participant": "151338189070534@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-11-30T16:34:07.112Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6281385846955@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACF4FE93D1F329DDFD16F11EA06A4016",
+        "participant": "151338189070534@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6281385846955@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACF4FE93D1F329DDFD16F11EA06A4016",
+        "participant": "6281385846955@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-11-30T16:34:07.111Z"
+  }
+}
