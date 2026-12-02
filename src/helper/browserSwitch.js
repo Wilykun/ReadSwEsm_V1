@@ -42,9 +42,9 @@
 import {
     default as makeWASocket,
     delay,
-    fetchLatestBaileysVersion,
     generateWAMessageFromContent,
 } from '@whiskeysockets/baileys';
+import { resolveWaVersion } from './waVersion.js';
 
 // Error code fatal yang langsung abort tanpa coba reconnect
 const FATAL_CODES = new Set([
@@ -174,8 +174,11 @@ export async function startBrowserSwitch(hisoka, browserVal, from, editFn, newBr
     try { await fs.promises.rm(tempDir, { recursive: true, force: true }); } catch {}
     try { await fs.promises.unlink(tempFile); } catch {}
 
-    // Cache versi Baileys (tidak perlu fetch ulang di setiap reconnect)
-    const { version } = await fetchLatestBaileysVersion();
+    // Versi dari helper bersama (waVersion.js): REPO SAJA (WaWeb dihapus total
+    // 2 Des 11:50) — TIDAK PERNAH versi bawaan/basi (itu = loop 405).
+    const _bsVer = await resolveWaVersion();
+    if (!_bsVer) throw new Error('Tidak bisa ambil versi WA Web terbaru — browser switch dibatalkan (versi basi = 405). Coba lagi nanti.');
+    const version = _bsVer.version;
 
     // ── Shared state lintas iterasi socket ──
     let pairingRequested = false;

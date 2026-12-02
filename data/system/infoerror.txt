@@ -8,7 +8,7 @@
 ════════════════════════════════════════════════════════════════════════
   FILE     : infoerror.txt
   Bot      : Wily Bot
-  Update   : 30/11/2026, 21.06.34  (realtime — diperbarui otomatis setiap ada error)
+  Update   : 02/12/2026, 05.05.41  (realtime — diperbarui otomatis setiap ada error)
 ════════════════════════════════════════════════════════════════════════
 
   RINGKASAN
@@ -23,24 +23,24 @@
 ────────────────────────────────────────────────────────────────────────
 
 ┌───────────────────────────────────────────────────────────────────────
-│  #001  —  AutoSholat
+│  #001  —  console.error
 ├┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 │  PESAN ERROR
-│  [AutoSholat] Audio pakai sumber cadangan (Wikimedia Commons).
+│  [31m[Groups] Gagal fetch grup:[39m Connection Closed
 │
 │  DETAIL
-│  Sumber      : AutoSholat
+│  Sumber      : console.error
 │  Frekuensi   : 1x (baru terjadi)
-│  Pertama     : 30/11/2026, 21.06.34
-│  Terakhir    : 30/11/2026, 21.06.34
+│  Pertama     : 02/12/2026, 05.05.41
+│  Terakhir    : 02/12/2026, 05.05.41
 │
 │  STACK TRACE (3 baris pertama)
-│  ▶  Error: [AutoSholat] Audio pakai sumber cadangan (Wikimedia Commons).
+│  ▶  Error: [31m[Groups] Gagal fetch grup:[39m Connection Closed
 │     at console.error (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/index.js:343:27)
-│     at Module.ambilAudioAdzan (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/SEMUA_FITUR/setting/autosholat.js?t=1793452770426.2114:427:21)
+│     at fetchGroupsWithRetry (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/index.js:1035:65)
 └───────────────────────────────────────────────────────────────────────
 
 ════════════════════════════════════════════════════════════════════════
   End of Report  —  Total: 1 jenis, 1 kejadian
-  Terakhir diperbarui: 30/11/2026, 21.06.34
+  Terakhir diperbarui: 02/12/2026, 05.05.41
 ════════════════════════════════════════════════════════════════════════

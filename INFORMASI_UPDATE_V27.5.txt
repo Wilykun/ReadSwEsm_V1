@@ -7,9 +7,9 @@ _📅 Jumat, 23 Oktober 2026_
 ━━━━━━━━━━━━━━━━━━━━━━
 🤖 *WILY BOT* — `V27.5`
 ✨ *11 Fitur Baru*
-🐛 *17 Fix Bug*
+🐛 *18 Fix Bug*
 🛠️ *5 Fix Error*
-🚀 *16 Perubahan*
+🚀 *17 Perubahan*
 ⚠️ *1 Hapus Fitur*
 ━━━━━━━━━━━━━━━━━━━━━━
 ✨ *FITUR BARU*
@@ -195,6 +195,11 @@ _📅 Jumat, 23 Oktober 2026_
    • Balasan kini menyebut fps stikernya (mis. "9 fps"); entri hotReload `voCache` yang tertinggal dari penghapusan .rvo juga dibersihkan (sebelumnya tiap restart log "1 gagal").
 > _Hasil: Shorts 15 dtk yang sama kini 9 fps (109 frame, dulu 74 frame 6 fps) dengan ukuran tetap ≤500 KB; suara vs gerakan sinkron. Terverifikasi sim 6/6 (video sintetis beep+kilat + file nyata Shorts) + sim .sticaudio 19/19._
 
+18. *.readsw — Status Tidak Masuk Sama Sekali (Zombie Sejak 1 Des 07:15)*
+   • Penyebab: WA mengubah cara kirim status — kini sebagai node tag "status" (from=status@broadcast, isi terenkripsi skmsg/pkmsg), bukan lagi tag "message". Baileys 7.0.0 tidak punya handler CB:status (hanya CB:message), jadi 50 frame status yang masuk soket 12:15–12:18 semuanya tercatat "unhandled" dan dibuang sebelum didekripsi — config ON, handler utuh, tapi 0 status sampai. Bukan karena code ketinggalan: riset GitHub membuktikan tidak ada code readsw Node yang lebih baru, code kita malah superset repo asli.
+   • Fix: di index.js sesudah makeWASocket, node status diteruskan ke handler pesan Baileys sendiri: hisoka.ws.on('CB:status', node => hisoka.ws.emit('CB:message', node)) — handler itu tidak peduli tag, jadi status didekripsi + upsert seperti pesan biasa. Ditambah debug log .readsw (src/helper/swDebug.js + 8 titik di event.js, tulis data/sw-debug.log: MASUK/TERDETEKSI/SUCCESS/SKIP) dan shouldSyncHistoryMessage: () => true (kembalikan sync history FULL ala Baileys rc.6).
+> _Hasil: 11 status pertama terbaca + direaksi dalam 40 detik sesudah restart (Hen V2 x6, STCZZ, yae, saepulfariz, Liam), lalu berlanjut normal (19 SUCCESS s/d 12:28). Terverifikasi sim 12/12 (routing loop emit-key asli socket.js + node status asli dari frame live + regresi pesan biasa tetap 1x) + tes live._
+
 ━━━━━━━━━━━━━━━━━━━━━━
 🛠️ *FIX ERROR*
 ━━━━━━━━━━━━━━━━━━━━━━
@@ -222,6 +227,7 @@ _📅 Jumat, 23 Oktober 2026_
 5. *Koneksi Bot — Error 405 (Soket Ditutup WA Terus-Menerus)*
    • Penyebab: bot mengambil versi WA Web dari repo Baileys (fetchLatestBaileysVersion) — Baileys 7.0.0-rc14 terakhir rilis Juli 2026, versinya mentok 2.3000.1043857760 dan mengklaim isLatest true, padahal WA Web live sudah 2.3000.10566xxxxx; WA menolak versi basi dan menutup soket dengan 405, restart pun mengambil versi basi yang sama sehingga loop tidak pernah sembuh.
    • Fix: versi kini diambil langsung dari web.whatsapp.com/sw.js (fetchLatestWaWebVersion) tiap connect, repo Baileys hanya cadangan, dan hanya dipakai bila lebih baru dari versi bawaan; versi terakhir disimpan di data/wa-version.json sebagai cadangan; bila semua fetch gagal bot tidak start dengan versi basi (error jelas, bukan loop 405 buta).
+   • Perubahan 2 Des: WaWeb DIHAPUS TOTAL atas perintah owner — satu-satunya sumber live kini repo Baileys (src/helper/waVersion.js); gate perbandingan diperbaiki `>` → `>=` karena konstanta bawaan Baileys 7.0.0 (1056491763) sama persis dengan versi repo sehingga versi sah sempat ditolak dan bot FATAL-loop. Issue #2943 di repo Baileys resmi DITUTUP (fix upstream PR #2939: bump konstanta ke 1056491763, rilis v7.0.0) — tapi itu bump mingguan, bukan perbaikan struktural, jadi gate >= + file tersimpan + FATAL tetap jadi pengaman.
 > _Hasil: soket ESTABLISHED tanpa 405, pairing sukses, bot ONLINE 315 commands._
 
 ━━━━━━━━━━━━━━━━━━━━━━
@@ -311,6 +317,12 @@ _📅 Jumat, 23 Oktober 2026_
    • Contoh: `.sja` → `.s` (80%); `.emojis` → 7 varian emoji. Format rapih: quote, *bold*, _italic_, ~coret~, `kode`.
    • *Baru — bisa diaktifkan/dinonaktifkan:* `.alias` (menu tombol pilih) / `.alias on` / `.alias off`, tersimpan realtime di config.json (seksi `alias`). Bila sudah aktif, bot sebutkan sudah aktif sejak kapan + sudah berapa lama.
 > _Hasil: bot paham maksud meski salah ketik._
+
+17. *Upgrade Baileys ke 7.0.0 Stabil (1 Des 2026, rilis resmi)*
+   • package.json kini "npm:@whiskeysockets/baileys@latest" → terpasang 7.0.0 stabil (516 paket, tanpa ubah kode bot).
+   • Perubahan perilaku: profil Windows kini WIN_HYBRID (server WA menolak WIN32 dengan 428 sejak ~30 Jun 2026 — kena profil Windows v2/v5/v9/v13); download media kini pakai host mmg.whatsapp.net (placeholder a.whatsapp.net diabaikan) — jalur yang dipakai .reacts add, .sticaudio, dan .antisticker (cek EXIF); konstanta versi WA Web naik ke 1056491763.
+   • Catatan: default shouldSyncHistoryMessage 7.0.0 menolak sync FULL — dikembalikan ke () => true supaya status lama tetap masuk lewat history (lihat Bug #18).
+> _Hasil: Baileys 7.0.0 jalan stabil, bot ONLINE 315 commands._
 
 ━━━━━━━━━━━━━━━━━━━━━━
 ⚠️ *HAPUS FITUR*

@@ -2,18 +2,42 @@
   "events": [
     {
       "type": "connected",
-      "connectedAt": "2026-12-01T05:22:15.838Z"
+      "connectedAt": "2026-12-02T05:31:37.141Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-12-02T05:21:05.301Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-12-02T05:15:53.777Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-12-02T05:14:21.406Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-12-02T05:05:42.288Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-12-02T05:05:29.800Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-12-02T04:57:00.692Z"
     },
     {
       "type": "pairing",
       "code": "AAAA-AAAA",
       "number": "6289681008411",
-      "startAt": "2026-12-01T05:20:29.770Z",
-      "expireAt": "2026-12-01T05:23:29.770Z",
+      "startAt": "2026-12-02T04:55:39.124Z",
+      "expireAt": "2026-12-02T04:58:39.124Z",
       "durationSeconds": 180,
-      "sessionExpireAt": "2026-12-01T05:23:29.770Z"
+      "sessionExpireAt": "2026-12-02T04:58:39.124Z"
     }
   ],
-  "lastUpdated": "2026-12-01T05:22:15.839Z",
-  "sessionStart": "2026-12-01T05:20:29.807Z"
+  "lastUpdated": "2026-12-02T05:31:37.141Z",
+  "sessionStart": "2026-12-02T04:55:39.148Z"
 }

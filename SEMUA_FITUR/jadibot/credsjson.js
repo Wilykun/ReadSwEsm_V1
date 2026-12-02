@@ -25,8 +25,8 @@
 'use strict';
 
 import { importLazy } from '../../src/helper/esmLazy.js';
+import { resolveWaVersion } from '../../src/helper/waVersion.js';
 import { default as makeWASocket,
-        fetchLatestBaileysVersion,
         useMultiFileAuthState,
         DisconnectReason, } from '@whiskeysockets/baileys';
 import fs from 'fs';
@@ -111,6 +111,11 @@ async function startCredsJsonSession(number, opts = {}) {
     let reconnectCount   = 0;
     let currentSock      = null;
 
+    // Versi WA Web dari helper bersama (src/helper/waVersion.js): REPO SAJA (WaWeb dihapus total 2 Des 11:50) — TIDAK PERNAH versi bawaan/basi (itu = loop 405). Diambil sekali di awal, reconnect pakai versi yang sama.
+    const _ver = await resolveWaVersion();
+    if (!_ver) throw new Error('Tidak bisa ambil versi WA Web terbaru — sesi credsjson tidak distart dengan versi basi (405). Coba lagi nanti.');
+    const version = _ver.version;
+
     // Timeout global 3 menit
     const timeoutHandle = setTimeout(async () => {
         if (connected || aborted) return;
@@ -123,7 +128,6 @@ async function startCredsJsonSession(number, opts = {}) {
         if (aborted) return;
 
         const { state, saveCreds } = await useMultiFileAuthState(sessionDir);
-        const { version }          = await fetchLatestBaileysVersion();
 
         const sock = makeWASocket({
             version,

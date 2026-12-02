@@ -20,8 +20,9 @@
   "geminiApiKey": "AQ.Ab8RN6JLifgnMylxeLS9EpFmzPrkpHIPYPorfsBLTYoVvTKMdg",
   "autoOnline": {
     "enabled": true,
-    "intervalSeconds": 900,
-    "startedAt": 1792641471968
+    "intervalSeconds": 604800,
+    "startedAt": 1796187916989,
+    "durationSeconds": 604800
   },
   "autoTyping": {
     "enabled": false,
@@ -54,8 +55,8 @@
     },
     "dilihat": {
       "120363407772408064@newsletter": {
-        "terakhirPost": 1796060002000,
-        "jumlahPost": 169
+        "terakhirPost": 1796121612000,
+        "jumlahPost": 172
       },
       "120363427810079465@newsletter": {
         "terakhirPost": 1794412274000,
@@ -70,32 +71,32 @@
         "jumlahPost": 1
       },
       "120363380388430434@newsletter": {
-        "terakhirPost": 1796060089000,
-        "jumlahPost": 240
+        "terakhirPost": 1796189242000,
+        "jumlahPost": 250
       },
       "120363408975923153@newsletter": {
         "terakhirPost": 1795958707000,
         "jumlahPost": 19
       },
       "120363400911374213@newsletter": {
-        "terakhirPost": 1796102661000,
-        "jumlahPost": 83
+        "terakhirPost": 1796103611000,
+        "jumlahPost": 84
       },
       "120363425281725693@newsletter": {
-        "terakhirPost": 1796039288000,
-        "jumlahPost": 110
+        "terakhirPost": 1796121782000,
+        "jumlahPost": 115
       },
       "120363312297133690@newsletter": {
-        "terakhirPost": 1796042150000,
-        "jumlahPost": 37
+        "terakhirPost": 1796105157000,
+        "jumlahPost": 38
       },
       "120363399226798445@newsletter": {
         "terakhirPost": 1795656846000,
         "jumlahPost": 7
       },
       "120363408668270262@newsletter": {
-        "terakhirPost": 1796077628000,
-        "jumlahPost": 31
+        "terakhirPost": 1796105282000,
+        "jumlahPost": 32
       },
       "120363427659235345@newsletter": {
         "terakhirPost": 1795675190000,
@@ -114,8 +115,8 @@
         "jumlahPost": 8
       },
       "120363426504310215@newsletter": {
-        "terakhirPost": 1796077611000,
-        "jumlahPost": 65
+        "terakhirPost": 1796123825000,
+        "jumlahPost": 71
       },
       "120363427226572683@newsletter": {
         "terakhirPost": 1794572118000,

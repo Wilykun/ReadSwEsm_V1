@@ -41,6 +41,7 @@ import { getJadibotReadchat, getJadibotNumber, getJadibotEmojiMode, getJadibotAu
 import { telegram } from '../../src/helper/index.js';
 import { isNumber } from '../../src/helper/text.js';
 import { getRandomEmoji, getStatusEmojis, getMode } from '../../src/helper/emoji.js';
+import { swDebug } from '../../src/helper/swDebug.js';
 import { getTmpPath } from '../../src/helper/cleaner.js';
 import {
         SW_TRACK_USER_DIR,
@@ -103,6 +104,9 @@ const swProcessingSet = global.__swProcessingSet;
 // Pakai companion Map untuk track kapan msgId masuk ke Set.
 if (!global.__swProcessingSetTs) global.__swProcessingSetTs = new Map();
 const _swProcessingSetTs = global.__swProcessingSetTs;
+
+// SW-DEBUG: baris ini ditulis sekali tiap bot start (import modul) — bukti pemantau hidup walau belum ada status yang masuk.
+swDebug('PEMANTAU AKTIF — menunggu status masuk...');
 const _SW_SET_TTL = 2 * 60 * 60 * 1000; // 2 jam
 setInterval(() => {
         const cutoff = Date.now() - _SW_SET_TTL;
@@ -373,20 +377,24 @@ export default async function (m, hisoka) {
                                 }
                         }
                 }
+                // ── SW-DEBUG: catat SEMUA status yang sampai ke socket, sebelum gate mana pun
+                if (m.key?.remoteJid === 'status@broadcast') {
+                        swDebug(`MASUK fromMe=${!!m.key?.fromMe} type=${m.type || '?'} id=${m.key?.id || '?'}`);
+                }
                 // ini baru
                 if (!m.key?.fromMe && m.key?.remoteJid === 'status@broadcast' && m.message && m.type && m.type !== 'protocolMessage' && m.type !== 'reactionMessage') { // sampe sini
                         // Jadibot punya handler sendiri (handleJadibotSW di jadibot.js).
                         // Kalau event.js ikut proses → reaksi duplikat. Skip kalau bukan bot utama.
-                        if (hisoka.isMainBot === false) return;
+                        if (hisoka.isMainBot === false) { swDebug(`SKIP bukan-bot-utama id=${m.key?.id || '?'}`); return; }
 
                         const config = loadConfig();
                         const storyConfig = config.autoReadStory || {};
 
-                        if (storyConfig.enabled === false) return;
+                        if (storyConfig.enabled === false) { swDebug('SKIP readsw OFF (config)'); return; }
 
                         // ── SwTrack: in-memory dedup (sebelum resolve, tanpa baca disk)
                         const msgId = m.key?.id;
-                        if (!msgId || swProcessingSet.has(msgId)) return;
+                        if (!msgId || swProcessingSet.has(msgId)) { swDebug(`SKIP duplikat/tanpa-id id=${msgId || '?'}`); return; }
                         swProcessingSet.add(msgId);
                         _swProcessingSetTs.set(msgId, Date.now()); // untuk TTL cleanup
 
@@ -442,6 +450,7 @@ export default async function (m, hisoka) {
                         const _botNum = (hisoka.user?.id || '').split('@')[0].split(':')[0].replace(/[^0-9]/g, '');
                         const _senderNum = (resolvedPn || senderPn || '').split('@')[0].split(':')[0].replace(/[^0-9]/g, '');
                         if (_botNum && _senderNum && _botNum === _senderNum) {
+                                swDebug(`SKIP status-sendiri id=${msgId}`);
                                 swProcessingSet.delete(msgId);
                                 return;
                         }
@@ -453,6 +462,7 @@ export default async function (m, hisoka) {
                         const trackNumber = resolvedPn
                                 ? extractSwNumber(resolvedPn)
                                 : (senderPn ? extractSwNumber(senderPn) : null);
+                        swDebug(`TERDETEKSI ${trackNumber || senderJid || '?'} type=${m.type} id=${msgId} delay=${delayMs}ms`);
                         if (trackNumber) {
                                 if (isSwUserTracked(trackNumber, msgId)) {
                                         swProcessingSet.delete(msgId);
@@ -481,12 +491,14 @@ export default async function (m, hisoka) {
 
                         // Cek apakah story dihapus pengirim selama delay berlangsung
                         if (trackNumber && !!loadSwUser(trackNumber)[msgId]?.deleted) {
+                                swDebug(`SKIP dihapus-pengirim id=${msgId}`);
                                 swProcessingSet.delete(msgId);
                                 return;
                         }
 
                         const activeStoryConfig = loadConfig().autoReadStory || {};
                         if (activeStoryConfig.enabled === false) {
+                                swDebug('SKIP readsw dimatikan saat delay');
                                 swProcessingSet.delete(msgId);
                                 return;
                         }
@@ -673,6 +685,12 @@ export default async function (m, hisoka) {
                                         emoji: reactionSuccess ? usedReaction : null,
                                         processedAt: new Date().toISOString(),
                                 });
+                        }
+                        // ── SW-DEBUG: penanda sukses — status terdeteksi, receipt dikirim, reaksi (bila ada)
+                        if (reactionSuccess) {
+                                swDebug(`SUCCESS ${storyNumber} ${storyName} type=${m.type} read=dikirim react=${usedReaction} id=${msgId}`);
+                        } else {
+                                swDebug(`SELESAI-TANPA-REAKSI ${storyNumber} ${storyName} type=${m.type} read=dikirim react=${usedReaction} id=${msgId}`);
                         }
                         // msgId TIDAK dihapus dari swProcessingSet setelah diproses —
                         // biarkan tetap sebagai pelindung dedup kalau WA re-deliver story yang sama

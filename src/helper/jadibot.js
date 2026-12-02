@@ -26,7 +26,6 @@
 
 import {
   default as makeWASocket,
-  fetchLatestBaileysVersion,
   DisconnectReason,
   jidNormalizedUser,
   jidDecode,
@@ -40,6 +39,7 @@ import {
 
 import fs from 'fs'
 import path from 'path'
+import { resolveWaVersion } from './waVersion.js'
 import pino from 'pino'
 import QRCode from 'qrcode'
 import { execFile } from 'child_process'
@@ -127,18 +127,18 @@ const JADIBOT_EXPIRY_WARNING_THRESHOLDS = [
 ]
 
 /* ================= BAILEYS VERSION CACHE ================= */
-// Fetch sekali saja — reconnect berikutnya pakai cache, tidak request internet lagi
+// Fetch sekali saja — reconnect berikutnya pakai cache, tidak request internet lagi.
+// Versi diambil dari helper bersama (waVersion.js): REPO SAJA (WaWeb dihapus
+// total 2 Des 11:50) — TIDAK PERNAH versi bawaan/basi (itu = loop 405).
+// Bila helper gagal total, getJadibotVersion melempar supaya start jadibot
+// gagal dengan pesan jelas, bukan jalan dengan versi basi lalu 405.
 let _cachedBaileysVersion = null
 async function getJadibotVersion() {
   if (_cachedBaileysVersion) return _cachedBaileysVersion
-  try {
-    const result = await fetchLatestBaileysVersion()
-    _cachedBaileysVersion = result
-    return result
-  } catch {
-    // Fallback ke versi stabil jika fetch gagal
-    return { version: [2, 3000, 1015901307], isLatest: false }
-  }
+  const _v = await resolveWaVersion()
+  if (!_v) throw new Error('Tidak bisa ambil versi WA Web terbaru — jadibot tidak distart dengan versi basi (405). Coba lagi nanti.')
+  _cachedBaileysVersion = _v
+  return _v
 }
 
 /* ================= STATE ================= */

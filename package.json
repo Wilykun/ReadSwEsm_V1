@@ -34,7 +34,7 @@
     "@gradio/client": "^2.3.0",
     "@hapi/boom": "^10.0.1",
     "@twemoji/api": "^17.0.3",
-    "@whiskeysockets/baileys": "latest",
+    "@whiskeysockets/baileys": "npm:@whiskeysockets/baileys@latest",
     "@ybd-project/ytdl-core": "^6.0.8",
     "adm-zip": "^0.5.17",
     "archiver": "^7.0.1",
