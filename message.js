@@ -992,6 +992,19 @@ export default async function ({ message, type: messagesType }, hisoka) {
                         if (await handleAntiStickerCallbacks({ hisoka, m, tolak, logCommand, loadConfig, saveConfig })) return;
                 }
 
+                // ── Handle tap button + balasan .buatakun (__buatakun_* / OTP / edit email) ──
+                {
+                        const { handleBuatakunCallbacks, handleBuatakunReply } = await importLazy(path.resolve('./SEMUA_FITUR/tools/buatakun-cmd.js'));
+                        if (await handleBuatakunCallbacks({ hisoka, m, tolak, logCommand, Button })) return;
+                        if (await handleBuatakunReply({ hisoka, m, tolak, logCommand, Button })) return;
+                }
+
+                // ── Handle balasan .gantiemail (panduan email lama/baru + kode) ──
+                {
+                        const { handleGantiemailReply } = await importLazy(path.resolve('./SEMUA_FITUR/tools/gantiemail-cmd.js'));
+                        if (await handleGantiemailReply({ hisoka, m, tolak, logCommand })) return;
+                }
+
                 // ── Handle pending hentaidad confirm (Lanjutkan/Tidak) → hentaidad.js ──
                 {
                         const { handleHentaidadConfirm } = await importLazy(path.resolve('./SEMUA_FITUR/anime/hentaidad.js'));

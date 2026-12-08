@@ -78,5 +78,25 @@
     "maxWarn": 10,
     "method": "Status WA",
     "ts": 1795607719934
+  },
+  {
+    "gid": "120363383540766761@g.us",
+    "senderJid": "6285784849423@s.whatsapp.net@s.whatsapp.net",
+    "senderNum": "6285784849423",
+    "action": "warn",
+    "warnCount": 1,
+    "maxWarn": 10,
+    "method": "Status WA",
+    "ts": 1796209410606
+  },
+  {
+    "gid": "120363383540766761@g.us",
+    "senderJid": "6282136282264@s.whatsapp.net@s.whatsapp.net",
+    "senderNum": "6282136282264",
+    "action": "warn",
+    "warnCount": 1,
+    "maxWarn": 10,
+    "method": "Caption/Reply",
+    "ts": 1796209411947
   }
 ]

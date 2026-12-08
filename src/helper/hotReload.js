@@ -230,6 +230,8 @@ const WATCHED_FILES = [
     { key: 'notifCmd', rel: 'SEMUA_FITUR/tools/notif-cmd.js', lazy: true },
     { key: 'readchCmd', rel: 'SEMUA_FITUR/tools/readch-cmd.js', lazy: true },
     { key: 'cfcCmd', rel: 'SEMUA_FITUR/tools/cfc-cmd.js', lazy: true },
+    { key: 'buatakun', rel: 'SEMUA_FITUR/tools/buatakun-cmd.js', lazy: true },
+    { key: 'gantiemail', rel: 'SEMUA_FITUR/tools/gantiemail-cmd.js', lazy: true },
     { key: 'waifu', rel: 'SEMUA_FITUR/anime/waifu.js', lazy: true },
     // News
     { key: 'malnews', rel: 'SEMUA_FITUR/news/malnews.js', lazy: true },

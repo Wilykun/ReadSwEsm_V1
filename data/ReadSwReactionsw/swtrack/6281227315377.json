@@ -1,55 +1,10 @@
 {
-  "ACB7EB4DF33CFF8C45663A60F68821C5": {
-    "id": "ACB7EB4DF33CFF8C45663A60F68821C5",
+  "AC23E1C8530FD5A341D59449A5AEDB65": {
+    "id": "AC23E1C8530FD5A341D59449A5AEDB65",
     "sender": "6281227315377@s.whatsapp.net",
-    "name": "nnabil N dua.",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-30T08:05:09.092Z",
-    "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐟",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6281227315377",
-    "resolvedPn": "6281227315377@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6281227315377@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACB7EB4DF33CFF8C45663A60F68821C5",
-      "participant": "113322762481669@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-11-30T13:48:21.832Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6281227315377@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACB7EB4DF33CFF8C45663A60F68821C5",
-        "participant": "113322762481669@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6281227315377@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACB7EB4DF33CFF8C45663A60F68821C5",
-        "participant": "6281227315377@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-11-30T08:05:11.253Z",
-    "deleted": true,
-    "deletedAt": "2026-11-30T13:48:21.832Z"
-  },
-  "AC4DFF8B41CB6B65DD3A0B68AC1B07C1": {
-    "id": "AC4DFF8B41CB6B65DD3A0B68AC1B07C1",
-    "sender": "6281227315377@s.whatsapp.net",
-    "name": "nnabil N dua.",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-30T09:45:38.052Z",
+    "name": "nnabil N nya dua.",
+    "type": "conversation",
+    "arrivedAt": "2026-12-08T04:54:33.950Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
@@ -62,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6281227315377@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC4DFF8B41CB6B65DD3A0B68AC1B07C1",
+      "id": "AC23E1C8530FD5A341D59449A5AEDB65",
       "participant": "113322762481669@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-30T10:08:31.509Z",
+    "updatedAt": "2026-12-08T04:54:38.843Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6281227315377@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC4DFF8B41CB6B65DD3A0B68AC1B07C1",
+        "id": "AC23E1C8530FD5A341D59449A5AEDB65",
         "participant": "113322762481669@lid",
         "addressingMode": "lid"
       },
@@ -80,13 +35,97 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6281227315377@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC4DFF8B41CB6B65DD3A0B68AC1B07C1",
+        "id": "AC23E1C8530FD5A341D59449A5AEDB65",
         "participant": "6281227315377@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-30T09:45:46.036Z",
-    "deleted": true,
-    "deletedAt": "2026-11-30T10:08:31.509Z"
+    "processedAt": "2026-12-08T04:54:38.843Z"
+  },
+  "ACFB6A1232A576D1F725F89595589DFB": {
+    "id": "ACFB6A1232A576D1F725F89595589DFB",
+    "sender": "6281227315377@s.whatsapp.net",
+    "name": "nnabil.",
+    "type": "videoMessage",
+    "arrivedAt": "2026-12-08T06:18:06.622Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🦈",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6281227315377",
+    "resolvedPn": "6281227315377@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6281227315377@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACFB6A1232A576D1F725F89595589DFB",
+      "participant": "113322762481669@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-12-08T06:18:22.403Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6281227315377@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACFB6A1232A576D1F725F89595589DFB",
+        "participant": "113322762481669@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6281227315377@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACFB6A1232A576D1F725F89595589DFB",
+        "participant": "6281227315377@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-12-08T06:18:22.403Z"
+  },
+  "AC5E3CCBA441DCF58C5EEC0C8E8B2BD2": {
+    "id": "AC5E3CCBA441DCF58C5EEC0C8E8B2BD2",
+    "sender": "6281227315377@s.whatsapp.net",
+    "name": "nnabil.",
+    "type": "videoMessage",
+    "arrivedAt": "2026-12-08T07:29:11.505Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🐠",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6281227315377",
+    "resolvedPn": "6281227315377@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6281227315377@s.whatsapp.net",
+      "fromMe": false,
+      "id": "AC5E3CCBA441DCF58C5EEC0C8E8B2BD2",
+      "participant": "113322762481669@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-12-08T07:29:18.715Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6281227315377@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC5E3CCBA441DCF58C5EEC0C8E8B2BD2",
+        "participant": "113322762481669@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6281227315377@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC5E3CCBA441DCF58C5EEC0C8E8B2BD2",
+        "participant": "6281227315377@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-12-08T07:29:18.715Z"
   }
 }

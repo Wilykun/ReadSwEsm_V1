@@ -6,8 +6,8 @@
 _📅 Jumat, 23 Oktober 2026_
 ━━━━━━━━━━━━━━━━━━━━━━
 🤖 *WILY BOT* — `V27.5`
-✨ *11 Fitur Baru*
-🐛 *18 Fix Bug*
+✨ *13 Fitur Baru*
+🐛 *19 Fix Bug*
 🛠️ *5 Fix Error*
 🚀 *17 Perubahan*
 ⚠️ *1 Hapus Fitur*
@@ -91,6 +91,19 @@ _📅 Jumat, 23 Oktober 2026_
    • Di grup: hanya bila bot jadi admin (dicek realtime via groupMetadata tiap stiker, fallback cache KV `botadmin/botadmin` + groups.read, pola yang sama seperti antilink)
    • Log console `[antisticker]` di setiap keputusan (HAPUS / SKIP mode tidak cocok / SKIP bukan admin / SKIP stiker bot sendiri) supaya kelihatan work atau tidak
 > _Hasil: teruji sim 36/36 (plugin asli, mock sock) + sim EXIF 16/16 (parser EXIF sound-sha256 + hook mode audio/biasa/semua + fail-safe unduh gagal) — menu 4 baris + on/off/mode langsung + ganti mode saat ON + hapus sesuai mode (semua/biasa/audio) + grup-only + skip bukan admin / stiker sendiri / jadibot / OFF / teks + callback 4 tombol + round-trip patch decode (stiker + field 134 → penanda true, stiker tanpa field 134 → tanpa penanda, pesan teks utuh) + fallback cache admin + admin via LID + deteksi audio resmi via EXIF (WebP EXIF bawa sound-sha256 → audio, tanpa EXIF / EXIF tanpa kunci / string di data gambar → biasa, tanpa false positive). Teruji live: 14 stiker biasa kehapus di grup (mode semua, bot admin) sesudah restart; hapus stiker audio resmi di mode audio menunggu tes HP._
+
+12. *.buatakun — Buat Akun Muse.ai Otomatis (email → kode invite → OTP)*
+   • Ketik `.buatakun` → panduan lengkap contoh step (format WA penuh: tebal, miring, coret, kode, daftar bernomor/berpoint, kutip), lalu balas email → balas kode invite (contoh: `MOTLQX`) → balas kode OTP 6 digit dari email itu → akun jadi + redeem kode invite jadi 1B token.
+   • `.buatakun <email>` langsung: kode invite tetap ditanya dulu sebelum OTP dikirim; balas `pakai` untuk kode tersimpan, `lewati` untuk tanpa redeem.
+   • Mesin HTTP muse-protocol (fork snowfishgo) + relay Cloudflare Worker (muse.ai menolak proxy VM 403), tanpa browser. Auto-detek email baru vs sudah terdaftar dari jawaban server.
+   • Semua balasan wajib reply (quote) ke pesan pemicu, fallback kirim langsung; pesan-pesan alur (perintah, email/invite/OTP, prompt bot) dihapus otomatis sesudah akun jadi/dibatalkan, pesan hasil akhir dipertahankan. Owner-only.
+> _Hasil: teruji sim alur 12/12 + reply/auto-hapus 10/10 (driver palsu, tanpa OTP sungguhan) + tes live: akun pertama jadi, akun kedua redeem kode invite → 1B token masuk._
+
+13. *.gantiemail — Ganti Email Login Muse.ai (wizard)*
+   • Ketik `.gantiemail` → balas email lama → balas email baru → balas kode login 6 digit (dikirim ke email lama) → balas kode verifikasi 6 digit (dikirim ke email baru).
+   • Bot mengumpulkan data (email + kode) di data/gantiemail/job.json; langkah klik Accounts Center Meta (login, tambah email baru, jadikan default, hapus email lama) dikerjakan dari browser — script bot tidak bisa klik browser.
+   • Guard: email lama hanya dihapus sesudah email baru terverifikasi; email baru sama dengan email lama ditolak; pengirim lain diabaikan. Owner-only.
+> _Hasil: teruji sim wizard 13/13 (tahap, validasi email, tolak email baru = lama, OTP 5 digit tidak maju, pengirim lain diabaikan, status, batal, arg langsung, balasan ber-prefix diabaikan); tes HP menunggu._
 
 ━━━━━━━━━━━━━━━━━━━━━━
 🐛 *BUG FIX*
@@ -200,6 +213,11 @@ _📅 Jumat, 23 Oktober 2026_
    • Fix: di index.js sesudah makeWASocket, node status diteruskan ke handler pesan Baileys sendiri: hisoka.ws.on('CB:status', node => hisoka.ws.emit('CB:message', node)) — handler itu tidak peduli tag, jadi status didekripsi + upsert seperti pesan biasa. Ditambah debug log .readsw (src/helper/swDebug.js + 8 titik di event.js, tulis data/sw-debug.log: MASUK/TERDETEKSI/SUCCESS/SKIP) dan shouldSyncHistoryMessage: () => true (kembalikan sync history FULL ala Baileys rc.6).
 > _Hasil: 11 status pertama terbaca + direaksi dalam 40 detik sesudah restart (Hen V2 x6, STCZZ, yae, saepulfariz, Liam), lalu berlanjut normal (19 SUCCESS s/d 12:28). Terverifikasi sim 12/12 (routing loop emit-key asli socket.js + node status asli dari frame live + regresi pesan biasa tetap 1x) + tes live._
 
+19. *.nekopoinotif — Notif Gagal Massal karena Fetch Tanpa Retry*
+   • Penyebab: perintah `.nekopoinotif on` sebenarnya sehat, tapi fetch nekopoi.care gagal massal (591 gagal vs 90 sukses: Jina 429 rate-limit, REST timeout, proxy ECONNREFUSED) sehingga notif tidak pernah terkirim.
+   • Fix: fetch di SEMUA_FITUR/anime/nekopoi.js kini retry + backoff (REST 10 dtk + 1 retry, direct 2x, Jina 3x, 429 jeda 10 dtk).
+> _Hasil: teruji sim on 5/5 + tombol asli 3/3 + fetch 4/4 dua kali + retry fault-injection 3/3; tes HP sesudah fix menunggu._
+
 ━━━━━━━━━━━━━━━━━━━━━━
 🛠️ *FIX ERROR*
 ━━━━━━━━━━━━━━━━━━━━━━
@@ -210,7 +228,8 @@ _📅 Jumat, 23 Oktober 2026_
 2. *.nekopoinotif — Error 403 & Thumbnail Hilang*
    • Transport listing/detail pindah ke Jina (direct diblokir Cloudflare 403; translate ditolak karena situs ori Indonesia).
    • Thumbnail kini lewat Photon CDN (i0.wp.com, CDN yang sama dipakai animasu) — sebelumnya thumbnail langsung dari nekopoi.care yang diblokir Cloudflare sehingga tidak tampil; bila gambar gagal, notif tetap terkirim sebagai teks.
-> _Hasil: `.nekopoinotif test` & notif nekopoi terkirim lengkap dengan thumbnail._
+   • Fetch kini retry + backoff (3 Des): sebelumnya sekali gagal langsung "❌ Gagal" di `.nekopoinotif test` dan scheduler menit itu skip diam-diam — log 591 gagal vs 90 sukses (Jina 429 rate-limit, REST API timeout 30 dtk, proxy ECONNREFUSED). Kini REST timeout 30→10 dtk + retry 1x, direct 2x, Jina 3x (429 jeda 10 dtk).
+> _Hasil: `.nekopoinotif test` & notif nekopoi terkirim lengkap dengan thumbnail; fetch gagal-sementara kini pulih sendiri (sim retry 3/3 + fetch 4/4, scheduler pasca-restart 0 gagal fetch)._
 
 3. *.autosholat — Test Error (Jadwal & Audio)*
    • Jadwal sholat kini retry 3x (sebelumnya sekali stall >12 detik langsung "Gagal test").

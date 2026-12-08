@@ -93,41 +93,74 @@ function isCfBlockPage(html) {
     );
 }
 
+// ── RETRY ───────────────────────────────────────────────────────────────────
+// Semua fetch ke nekopoi.care/Jina itu rapuh dari VM ini (REST API timeout,
+// Jina 429 rate-limit, proxy kadang ECONNREFUSED) — tanpa retry, sekali gagal
+// langsung jadi "❌ Gagal" di `.nekopoinotif test` dan scheduler menit itu
+// skip diam-diam (591 gagal vs 90 sukses di log). Retry dgn backoff bikin
+// kegagalan sementara pulih sendiri sebelum menyerah.
+const TIDUR = (ms) => new Promise(r => setTimeout(r, ms));
+
 async function fetchHtmlViaJina(url) {
-    const r = await axios.get(JINA_BASE + url, {
-        headers: JINA_HEADERS,
-        timeout: 45000,
-        validateStatus: null,
-    });
-    const html = typeof r.data === 'string' ? r.data : '';
-    if (r.status !== 200 || !html) throw new Error(`Jina gagal: ${r.status}`);
-    if (isCfBlockPage(html)) throw new Error('Halaman diblokir Cloudflare (bahkan via Jina)');
-    return html;
+    let terakhir = null;
+    for (let i = 1; i <= 3; i++) {
+        try {
+            const r = await axios.get(JINA_BASE + url, {
+                headers: JINA_HEADERS,
+                timeout: 30000,
+                validateStatus: null,
+            });
+            const html = typeof r.data === 'string' ? r.data : '';
+            if (r.status !== 200 || !html) throw new Error(`Jina gagal: ${r.status}`);
+            if (isCfBlockPage(html)) throw new Error('Halaman diblokir Cloudflare (bahkan via Jina)');
+            return html;
+        } catch (e) {
+            terakhir = e;
+            // 429 = rate-limit sementara → jeda lebih lama; selain itu 3 dtk lalu 8 dtk
+            if (i < 3) await TIDUR(String(e?.message || '').includes('429') ? 10000 : (i === 1 ? 3000 : 8000));
+        }
+    }
+    throw terakhir;
 }
 
 async function fetchHtml(url) {
-    try {
-        const res = await axios.get(url, {
-            headers: HEADERS_HTML,
-            timeout: 30000,
-        });
-        const html = res.data || '';
-        if (isCfBlockPage(html)) return fetchHtmlViaJina(url);
-        return html;
-    } catch (_) {
-        // Direct gagal (403 CF / error jaringan) -> Jina. Jina mengembalikan
-        // URL asli (tidak ditulis ulang seperti translate.goog), jadi parser
-        // dan link download tidak perlu normalisasi.
-        return fetchHtmlViaJina(url);
+    let terakhir = null;
+    for (let i = 1; i <= 2; i++) {
+        try {
+            const res = await axios.get(url, {
+                headers: HEADERS_HTML,
+                timeout: 15000,
+            });
+            const html = res.data || '';
+            if (isCfBlockPage(html)) return fetchHtmlViaJina(url);
+            return html;
+        } catch (e) {
+            terakhir = e;
+            if (i < 2) await TIDUR(2000);
+        }
     }
+    // Direct gagal 2x (403 CF / error jaringan / proxy flap) -> Jina (ikut retry 3x).
+    return fetchHtmlViaJina(url);
 }
 
 async function fetchJson(url) {
-    const res = await axios.get(url, {
-        headers: HEADERS_JSON,
-        timeout: 30000,
-    });
-    return res.data;
+    // REST yang sehat jawab <2 dtk; timeout 30 dtk cuma buang waktu scheduler
+    // (tiap menit 2 kategori × 30 dtk = 60 dtk hangus sebelum fallback HTML).
+    // Fail-fast 10 dtk + 1 retry, lalu biar getCategoryPosts fallback ke HTML.
+    let terakhir = null;
+    for (let i = 1; i <= 2; i++) {
+        try {
+            const res = await axios.get(url, {
+                headers: HEADERS_JSON,
+                timeout: 10000,
+            });
+            return res.data;
+        } catch (e) {
+            terakhir = e;
+            if (i < 2) await TIDUR(2000);
+        }
+    }
+    throw terakhir;
 }
 
 // ── DETEKSI KATEGORI ───────────────────────────────────────────────────────────

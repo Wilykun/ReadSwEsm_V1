@@ -2,140 +2,279 @@
   "6282252134009": {
     "name": "STCZZ",
     "number": "6282252134009",
-    "reads": 716,
-    "reactions": 646,
-    "lastSeen": "2026-12-02T05:21:37.551Z",
+    "reads": 793,
+    "reactions": 722,
+    "lastSeen": "2026-12-08T04:55:47.092Z",
     "activeSW": {
-      "ACF35D0E37F2A43A154EF164E347D049": 1796188897551
+      "AC107918538792BE2A35445496421DC4": 1796705679154,
+      "AC199AEAFC2F3CC7161E3406211504F1": 1796705679543,
+      "ACBAE76F6F84EC8F65B5FB92D699494D": 1796705681399,
+      "AC6E21E39436FCB7290606862A9A8480": 1796705684985,
+      "AC0D53CD9D63855D119E709465F4C949": 1796705686487,
+      "ACA731CC29CE4A3CCC0931EC5C1E8A62": 1796705688999,
+      "AC8CBE0D60024D2B4B6112A65112F6F1": 1796705692338,
+      "ACED50DDAB10873C008A799D1F53290E": 1796705698792,
+      "AC8C5A3B867C26C120C1093BD5B4880C": 1796705722873,
+      "AC365FDABB1C2EC65D1EA3EBE53D788F": 1796705724111,
+      "ACDF4C40E5076A3E7A88346DAA0A3F87": 1796705729038,
+      "AC76D33A3BA40F991442BFBD5F3A6379": 1796705734497,
+      "AC5993C8BFADFC9B50F1B12F776F9FBA": 1796705745019,
+      "ACDF555DA362FEAB86CBAE6A00A32170": 1796705745304,
+      "AC79F41716FC943420D20AACB0B7BD1F": 1796705746793,
+      "ACDDB2FEF10590B870AEAD8505239F93": 1796705747092
     }
   },
   "6289688206739": {
     "name": "Wily",
     "number": "6289688206739",
-    "reads": 588,
-    "reactions": 574,
-    "lastSeen": "2026-11-30T12:38:43.458Z",
-    "activeSW": {}
+    "reads": 639,
+    "reactions": 625,
+    "lastSeen": "2026-12-08T07:55:49.525Z",
+    "activeSW": {
+      "A53678D38883D291258BB49DE4D57908": 1796705678529,
+      "A50744DD2BEE12BFEC6BE24BAB022621": 1796705679205,
+      "A579C41BE5632BBC3DFF99443F670F43": 1796705682949,
+      "3EB0FE76181E62DFDBD12E": 1796705686420,
+      "3EB03BF4DDED6EE3128A22": 1796705694362,
+      "3EB025293C34B59F35ACB8": 1796705698265,
+      "3EB0748490BFA94A93A3C1": 1796705698540,
+      "A51DDEA275AF25CA471AEA6F6D768340": 1796705698720,
+      "A5B71A41796FC415F7CEE0A4519E946F": 1796705719807,
+      "A5AE0D0FE53221720B5122C23D6E6BE2": 1796705723762,
+      "A5E82DD18F43A2FB3C745A2665E75E92": 1796705726810,
+      "3EB0015AE0358E79F3F12C": 1796705735794,
+      "A52AB6346928668C71B165BA055DAB0D": 1796705735940,
+      "A5F5D287FDDD68D6E7A8100E705CD6E6": 1796705739286,
+      "A59EA14C77BDAF93A0E2E60EE10FB316": 1796705740067,
+      "A59269378560EDB89DBCBCC9F824DDD5": 1796705741185,
+      "A59B48EA5BC400D3E8499B3503EBE65F": 1796705749680,
+      "A579927F7DD3BC14BC3D4BB5CE8B6E90": 1796716543068,
+      "A5D2B9D566F03DA725D73BBF0515CF77": 1796716549525
+    }
   },
   "6289678522775": {
     "name": "Zacky Ariansyah",
     "number": "6289678522775",
-    "reads": 387,
-    "reactions": 374,
-    "lastSeen": "2026-12-01T00:15:47.265Z",
-    "activeSW": {}
+    "reads": 426,
+    "reactions": 413,
+    "lastSeen": "2026-12-08T08:32:58.455Z",
+    "activeSW": {
+      "AC948DA0D26F36F8892AF48162D27CDC": 1796705674070,
+      "AC880C04C815ACB27C38757E0A6201EA": 1796705689471,
+      "AC300DF77E3CBB12641EB5C5DD2E817E": 1796705691933,
+      "AC386B2BE16B27C614F3AB2CD484DD00": 1796705699379,
+      "AC9B720849B70471513A534AFB325A24": 1796705701362,
+      "AC60BD32AAD367DC16E52C5A70BDD06A": 1796705706928,
+      "ACC343FB5AF06517BE5CD76136CE9087": 1796705707080,
+      "AC52B28A81D668C18C0CCED1F16878D1": 1796705713173,
+      "AC21D756D36DD841B88F348E9911AB3A": 1796705720894,
+      "AC721384EF977CCEABC2EAFAB82AF7F9": 1796705727700,
+      "AC0C224835CC0A10859AF01B33057AC9": 1796709277325,
+      "ACAF7C5066CB03FC32B2C91C5E753C8B": 1796709278700,
+      "AC93CC3EDBA11A47EF863DA1875AFD79": 1796718778455
+    }
   },
   "6285700996045": {
     "name": "yae",
     "number": "6285700996045",
-    "reads": 350,
-    "reactions": 343,
-    "lastSeen": "2026-12-02T05:21:56.809Z",
+    "reads": 382,
+    "reactions": 375,
+    "lastSeen": "2026-12-08T08:39:03.499Z",
     "activeSW": {
-      "A5ABAE41B4EB1BF06DF8ADD40B001D30": 1796188916809
+      "A5BCA0CAD043975E53421DFAC195CC65": 1796705684605,
+      "A50D05ADCD323AE1C46A0EF3FF0324D5": 1796705688600,
+      "00c13024-9cdc-46cf-90cd-d77b15b08b96": 1796705691876,
+      "A5FAF3710CDE78D700FFB10E7F905B29": 1796705699575,
+      "4cc4443c-c97b-47bb-8411-8676fe4c0772": 1796705706075,
+      "e4331b4e-40c9-4afd-9ec1-880de364898c": 1796705726970,
+      "A5475528E5F69B8DA4F1D3681FC5DA7A": 1796705731483,
+      "c7c906da-ef21-45bd-9de3-96d20f15f33d": 1796705732731,
+      "A50C4B80DBF58402C9A451F839E97E6B": 1796705735445,
+      "A52909A343B6A7A7EE258EF747D52C96": 1796705736522,
+      "A5524EBB2D6D204AC312C678DDB708FC": 1796705750235,
+      "A507003769CEF2DDBE63A71DC338ACF4": 1796713833594,
+      "A51FBC031C4D331733B4E232F1E53491": 1796719143499
     }
   },
   "6289654837567": {
     "name": ".",
     "number": "6289654837567",
-    "reads": 298,
-    "reactions": 284,
-    "lastSeen": "2026-12-02T05:21:34.148Z",
+    "reads": 325,
+    "reactions": 311,
+    "lastSeen": "2026-12-08T08:14:03.424Z",
     "activeSW": {
-      "ACBAEF99675BE62EE8E93A398F6150D7": 1796188894148
+      "AC3F348E75C41F9A7F3A05A7AD1B48F1": 1796705705616,
+      "AC54E0132DCB98B7F1B1B9FC6B71871A": 1796705706485,
+      "AC52F33B1102E00BFCCE14B6189F768B": 1796705735032,
+      "ACA1DFDADC326DF856A6D3C1CE1C1799": 1796708484345,
+      "ACDEDFF2AD6D418B52FD903C449995D5": 1796717643424
     }
   },
   "6282388417118": {
     "name": "Kaguya",
     "number": "6282388417118",
-    "reads": 272,
-    "reactions": 268,
-    "lastSeen": "2026-11-30T19:33:53.629Z",
-    "activeSW": {}
+    "reads": 302,
+    "reactions": 298,
+    "lastSeen": "2026-12-08T06:54:06.636Z",
+    "activeSW": {
+      "AC8B700B2CC222B1C3A185BDC6B6BAE5": 1796705674486,
+      "ACD40282320ADDBF85AA2EAB5BC0237B": 1796705694814,
+      "AC2A6756C46678080CC65F17E8B5561F": 1796705706318,
+      "AC89AF490FF576D92846458D8FD4C9D1": 1796705707009,
+      "AC8CC110455E264C8EE0773B9413537A": 1796705707533,
+      "AC3409FE4A0A2C0913605FF998549D60": 1796705732829,
+      "AC320F8494BFEE017857451798AC2D4C": 1796705742131,
+      "ACDF61DEF2B49A0D603FEB663A3046C2": 1796712846636
+    }
   },
   "6285216433695": {
     "name": "apalah dia",
     "number": "6285216433695",
-    "reads": 262,
-    "reactions": 249,
-    "lastSeen": "2026-11-30T17:04:44.884Z",
-    "activeSW": {}
+    "reads": 294,
+    "reactions": 281,
+    "lastSeen": "2026-12-08T04:55:42.206Z",
+    "activeSW": {
+      "AC57330C6CCACAF187CE0756840CF451": 1796705702269,
+      "AC169D50A77F33D30C156B940030E872": 1796705723692,
+      "AC8C5000493E74665E63F73683003D68": 1796705730360,
+      "AC9FB5BDED5BE9D5AB4090CE3467DCEA": 1796705731206,
+      "ACD5E36487A9DC1575B981F9E184D268": 1796705733841,
+      "ACE65AE68B3953814FD18FF828C0C5CB": 1796705737615,
+      "ACCA1C46C2C1468945DD24713BB95DC0": 1796705742206
+    }
   },
   "6285150762138": {
-    "name": "design",
+    "name": "HDR+",
     "number": "6285150762138",
-    "reads": 246,
-    "reactions": 224,
-    "lastSeen": "2026-11-30T10:50:52.252Z",
-    "activeSW": {}
+    "reads": 274,
+    "reactions": 252,
+    "lastSeen": "2026-12-08T04:55:32.669Z",
+    "activeSW": {
+      "A51C043223A4715C82E3E8EC066F6448": 1796705696972,
+      "A5CAD050B687DE26BCCAFBB1F45E5607": 1796705702465,
+      "A53B02072E971190F0D357BB2DF5A527": 1796705707235,
+      "A50ED294FE8AA456130EDE0D53D0E258": 1796705707428,
+      "A516D2E7F3E925BC622D305E0AD0149D": 1796705723416,
+      "A5A80FFBE1F30D0351CE34F3A8A92372": 1796705732669
+    }
   },
   "6282216501151": {
     "name": "saepulfariz",
     "number": "6282216501151",
-    "reads": 213,
-    "reactions": 202,
-    "lastSeen": "2026-12-02T05:21:25.893Z",
+    "reads": 237,
+    "reactions": 226,
+    "lastSeen": "2026-12-08T05:54:26.630Z",
     "activeSW": {
-      "ACCB635C424A7AEE9F8D7152F05C4D61": 1796188885893
+      "AC22755EABA063C32D4482727CDF9E4D": 1796705696294,
+      "ACD4547CEBFEA44BE64D00CC72D3F658": 1796705704569,
+      "5eb6a9d3-2ce0-4650-a8db-5565f7841f66": 1796705737326,
+      "AC52C90D59BE83CED98E8F5951ABE88C": 1796705737703,
+      "3d8c3540-a36d-4a2b-9fa1-956fc893f0fd": 1796705738308,
+      "AC9EA5F0CE0A718C1AAD08757006C2B2": 1796705739038,
+      "AC0DB30128BADF5DBA237571DEBAEF4E": 1796709266630
+    }
+  },
+  "6288239774015": {
+    "name": "woy",
+    "number": "6288239774015",
+    "reads": 224,
+    "reactions": 210,
+    "lastSeen": "2026-12-08T04:55:52.919Z",
+    "activeSW": {
+      "AC1DB3A4FE72D77F4879C73F3171708C": 1796705687923,
+      "AC71969BDF01824B788564094C1029B3": 1796705698319,
+      "AC2F5D84A44717383B16AE33A52A57E2": 1796705702897,
+      "AC4A2F6B81FCF2E2386121BA79A0D1B5": 1796705722344,
+      "AC781A1E5FB625E45D86668BCCA2DFE0": 1796705725056,
+      "ACB31F94A98E18ABD752BDF8BCD1A1D0": 1796705732966,
+      "ACD97A898BC95DE8C6B45724F589B03A": 1796705735673,
+      "AC6AF505F0061CC3B883AAF157DAF5E3": 1796705748759,
+      "AC53939661519D6CDD260FA0F7B2D866": 1796705752919
     }
   },
   "6281345393467": {
     "name": "Ardani",
     "number": "6281345393467",
-    "reads": 221,
-    "reactions": 191,
-    "lastSeen": "2026-11-27T08:00:22.871Z",
-    "activeSW": {}
+    "reads": 231,
+    "reactions": 201,
+    "lastSeen": "2026-12-08T04:54:54.254Z",
+    "activeSW": {
+      "ACA57A30246A1162B1D70DEEE94A83AB": 1796705694254
+    }
   },
-  "6288239774015": {
-    "name": "woy",
-    "number": "6288239774015",
-    "reads": 193,
-    "reactions": 179,
-    "lastSeen": "2026-11-30T15:09:26.961Z",
-    "activeSW": {}
+  "6288705922833": {
+    "name": "na",
+    "number": "6288705922833",
+    "reads": 215,
+    "reactions": 199,
+    "lastSeen": "2026-12-08T04:55:30.721Z",
+    "activeSW": {
+      "A5747848F22767734018F9BDB479E97B": 1796705686347,
+      "A57C609C0AAD726BF6E1C1BE91E52EE9": 1796705730721
+    }
   },
   "628388589625": {
     "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
     "number": "628388589625",
-    "reads": 176,
-    "reactions": 176,
-    "lastSeen": "2026-12-01T00:08:34.176Z",
-    "activeSW": {}
-  },
-  "6288705922833": {
-    "name": "𝗮𝗺𝗮𝗹𝗶𝗮",
-    "number": "6288705922833",
     "reads": 191,
-    "reactions": 175,
-    "lastSeen": "2026-12-02T05:41:25.115Z",
+    "reactions": 191,
+    "lastSeen": "2026-12-08T08:27:54.549Z",
     "activeSW": {
-      "A5A7E6B615AC7D89B3E447D3BDCA1572": 1796190085115
+      "AC8429BA75F1FD425B1FF241CC6ED032__part__05gzqp7j": 1796705703836,
+      "AC717C3A9E46254A6E27FEE55304F5EB": 1796705719103,
+      "AC60C71CFA9AED89BF4080CE5A9E4BEE__part__uansvg8w": 1796705731657,
+      "AC70AA2C63B76C7F0530D99CE4BF763B": 1796718474549
+    }
+  },
+  "6281393564657": {
+    "name": "γυς ρου",
+    "number": "6281393564657",
+    "reads": 189,
+    "reactions": 184,
+    "lastSeen": "2026-12-08T06:17:16.565Z",
+    "activeSW": {
+      "A5CF1FD01B9BD9EFAF19CBC95606678D": 1796705684285,
+      "A539097ABB08CF1C13CB748FF7F5904D": 1796705707618,
+      "A54859C7C627F6C3AB422585B026AF4F": 1796705707994,
+      "A5CA77A7CBC41D40EFF0668107355FCE": 1796705753057,
+      "A5D58BDAB450DE76DBB9F9926EEF2327": 1796706524818,
+      "A59266C2E7EBC18191155030EB3D2D0A": 1796710636565
     }
   },
   "62895328878799": {
     "name": "MikoErlic",
     "number": "62895328878799",
-    "reads": 189,
-    "reactions": 174,
-    "lastSeen": "2026-11-30T09:35:41.165Z",
-    "activeSW": {}
-  },
-  "6281393564657": {
-    "name": "γυς ρου",
-    "number": "6281393564657",
-    "reads": 175,
-    "reactions": 170,
-    "lastSeen": "2026-11-30T15:44:31.598Z",
-    "activeSW": {}
+    "reads": 198,
+    "reactions": 183,
+    "lastSeen": "2026-12-08T04:54:49.549Z",
+    "activeSW": {
+      "ACB231D1BA708634881BA0CCEE854430": 1796705685645,
+      "AC170FB0EFD229993F028981F2687BC2": 1796705689549
+    }
   },
   "6285394015819": {
     "name": "Farid",
     "number": "6285394015819",
-    "reads": 153,
-    "reactions": 147,
-    "lastSeen": "2026-11-29T13:59:12.690Z",
-    "activeSW": {}
+    "reads": 161,
+    "reactions": 155,
+    "lastSeen": "2026-12-08T05:00:27.759Z",
+    "activeSW": {
+      "ACBBE39110469D4F7D0FEE3C20233C39": 1796705693504,
+      "AC993A1BB7535B27C31575B7F15DBBA9": 1796705704474,
+      "AC08F3FD749B000ECFDA7B7F19B6E60A": 1796706027759
+    }
+  },
+  "6285799241374": {
+    "name": "𝕱",
+    "number": "6285799241374",
+    "reads": 160,
+    "reactions": 150,
+    "lastSeen": "2026-12-08T04:55:32.607Z",
+    "activeSW": {
+      "A55C295E73F15374057DFE9ABF600A1F": 1796705687533,
+      "A56E7EFB36553194C94A5FE073DCB6D1": 1796705706229,
+      "A55E6D2CE4FDFE6942301A8B0EF12B46": 1796705732607
+    }
   },
   "6283822135658": {
     "name": "cz",
@@ -145,21 +284,50 @@
     "lastSeen": "2026-11-14T00:47:12.806Z",
     "activeSW": {}
   },
-  "6285799241374": {
-    "name": "𝕱",
-    "number": "6285799241374",
-    "reads": 136,
-    "reactions": 126,
-    "lastSeen": "2026-11-30T11:51:42.348Z",
-    "activeSW": {}
+  "6282172560701": {
+    "name": "Nemuri•",
+    "number": "6282172560701",
+    "reads": 138,
+    "reactions": 128,
+    "lastSeen": "2026-12-08T04:55:39.967Z",
+    "activeSW": {
+      "ACE7A15F8910E5931CE0C718FF4F1E5E": 1796705685310,
+      "ACE27AA4950162E78EB072D8BF92571A": 1796705694763,
+      "AC86140C953B3E9EF98735BC9C83491C": 1796705727497,
+      "AC43E61C01F67C78EA98D8FEE714CF2D": 1796705739967
+    }
   },
   "6285649093224": {
     "name": "nuuyyyy",
     "number": "6285649093224",
-    "reads": 125,
-    "reactions": 118,
-    "lastSeen": "2026-11-30T16:00:04.226Z",
-    "activeSW": {}
+    "reads": 134,
+    "reactions": 127,
+    "lastSeen": "2026-12-08T04:55:06.160Z",
+    "activeSW": {
+      "AC07467A2536C613BB62739695ACB3A7": 1796705677608,
+      "ACDB97D7526C67921E66D4265DB8A639": 1796705706160
+    }
+  },
+  "6281222884622": {
+    "name": "~ Alfian",
+    "number": "6281222884622",
+    "reads": 140,
+    "reactions": 126,
+    "lastSeen": "2026-12-08T04:54:43.918Z",
+    "activeSW": {
+      "ACE1B419827E095FF2D7A49C1573C2C4": 1796705683918
+    }
+  },
+  "6285703470436": {
+    "name": "AL",
+    "number": "6285703470436",
+    "reads": 126,
+    "reactions": 124,
+    "lastSeen": "2026-12-08T04:55:15.954Z",
+    "activeSW": {
+      "AC710970843329C27681D81BA4F8D926": 1796705694691,
+      "AC734A385373F646087273BD4AA3F79E": 1796705715954
+    }
   },
   "6285183687492": {
     "name": "L 2",
@@ -169,29 +337,17 @@
     "lastSeen": "2026-11-11T14:14:58.432Z",
     "activeSW": {}
   },
-  "6285703470436": {
-    "name": "AL",
-    "number": "6285703470436",
-    "reads": 117,
-    "reactions": 115,
-    "lastSeen": "2026-11-30T09:59:05.181Z",
-    "activeSW": {}
-  },
-  "6282172560701": {
-    "name": "Nemuri•",
-    "number": "6282172560701",
-    "reads": 121,
-    "reactions": 111,
-    "lastSeen": "2026-11-30T01:01:18.640Z",
-    "activeSW": {}
-  },
-  "6281222884622": {
-    "name": "~ Alfian",
-    "number": "6281222884622",
-    "reads": 125,
-    "reactions": 111,
-    "lastSeen": "2026-11-30T13:35:29.329Z",
-    "activeSW": {}
+  "6281227315377": {
+    "name": "nnabil.",
+    "number": "6281227315377",
+    "reads": 127,
+    "reactions": 116,
+    "lastSeen": "2026-12-08T07:29:18.713Z",
+    "activeSW": {
+      "AC23E1C8530FD5A341D59449A5AEDB65": 1796705678841,
+      "ACFB6A1232A576D1F725F89595589DFB": 1796710702401,
+      "AC5E3CCBA441DCF58C5EEC0C8E8B2BD2": 1796714958713
+    }
   },
   "6287766516011": {
     "name": "Abauu'u",
@@ -201,173 +357,280 @@
     "lastSeen": "2026-11-29T14:42:44.726Z",
     "activeSW": {}
   },
-  "6281227315377": {
-    "name": "nnabil N dua.",
-    "number": "6281227315377",
-    "reads": 118,
-    "reactions": 107,
-    "lastSeen": "2026-11-30T09:45:46.034Z",
-    "activeSW": {}
-  },
   "62895323007900": {
-    "name": "Rejaanimm nonchalant 1975",
+    "name": "M. Faza An'Im Azkiya XI-I",
     "number": "62895323007900",
-    "reads": 113,
-    "reactions": 103,
-    "lastSeen": "2026-11-30T12:33:39.700Z",
-    "activeSW": {}
+    "reads": 115,
+    "reactions": 105,
+    "lastSeen": "2026-12-08T04:54:48.231Z",
+    "activeSW": {
+      "ACF0DE6DA79C5EFF55C58840998869C9": 1796705688231
+    }
   },
   "6283897069764": {
     "name": "WansXDR",
     "number": "6283897069764",
-    "reads": 103,
-    "reactions": 97,
-    "lastSeen": "2026-11-30T14:41:05.381Z",
-    "activeSW": {}
+    "reads": 111,
+    "reactions": 105,
+    "lastSeen": "2026-12-08T04:55:38.582Z",
+    "activeSW": {
+      "A53B604399565162FDB4F5396B67B6EF": 1796705681691,
+      "A5891E212CC31E9DB845659DED9C50F4": 1796705738582
+    }
   },
   "6281288237083": {
     "name": "Ryo",
     "number": "6281288237083",
-    "reads": 91,
-    "reactions": 91,
-    "lastSeen": "2026-11-30T11:35:11.851Z",
-    "activeSW": {}
-  },
-  "6285754553096": {
-    "name": "Azriel Sani/26705414",
-    "number": "6285754553096",
-    "reads": 102,
-    "reactions": 88,
-    "lastSeen": "2026-11-30T10:02:42.604Z",
-    "activeSW": {}
-  },
-  "6282113794951": {
-    "name": "naa",
-    "number": "6282113794951",
-    "reads": 88,
-    "reactions": 84,
-    "lastSeen": "2026-11-30T11:40:52.289Z",
-    "activeSW": {}
+    "reads": 101,
+    "reactions": 101,
+    "lastSeen": "2026-12-08T04:55:21.050Z",
+    "activeSW": {
+      "ACE58B29DD949A443895DAAEA80C8AA3": 1796705693126,
+      "AC620AA876D15820DFD857BE5E5DDB1D": 1796705694316,
+      "AC1D2705EC5042A16247E5E7B21C3A62": 1796705721050
+    }
   },
   "6283182665936": {
     "name": "aku LUI",
     "number": "6283182665936",
-    "reads": 92,
-    "reactions": 84,
-    "lastSeen": "2026-11-30T13:10:11.880Z",
-    "activeSW": {}
+    "reads": 103,
+    "reactions": 95,
+    "lastSeen": "2026-12-08T04:54:44.917Z",
+    "activeSW": {
+      "AC2E65B83E5EBE5729AC91CCD307DDCC": 1796705684917
+    }
+  },
+  "6282113794951": {
+    "name": "naa♡",
+    "number": "6282113794951",
+    "reads": 97,
+    "reactions": 93,
+    "lastSeen": "2026-12-08T04:55:09.822Z",
+    "activeSW": {
+      "AC90D74DB049DC710712BE1E0278FA15": 1796705689343,
+      "ACB028FB8011ACD9583C53143CCB8896": 1796705709822
+    }
   },
   "62882003110997": {
     "name": "sibukk",
     "number": "62882003110997",
-    "reads": 87,
-    "reactions": 80,
-    "lastSeen": "2026-11-30T15:17:51.864Z",
-    "activeSW": {}
+    "reads": 98,
+    "reactions": 91,
+    "lastSeen": "2026-12-08T04:55:04.059Z",
+    "activeSW": {
+      "ACBB3074DEAD39E7A6EE463C2FF28CFD": 1796705688543,
+      "AC850990C278440E8B0E691629625B1F": 1796705699467,
+      "AC8733A5B32439307A13CC280F64C287": 1796705704059
+    }
   },
-  "6287812372599": {
-    "name": "ZiiBa_Kadotani Anzu",
-    "number": "6287812372599",
-    "reads": 82,
-    "reactions": 77,
-    "lastSeen": "2026-11-29T12:37:11.047Z",
-    "activeSW": {}
+  "6285754553096": {
+    "name": "Azriel Sani/26705414",
+    "number": "6285754553096",
+    "reads": 105,
+    "reactions": 91,
+    "lastSeen": "2026-12-08T04:55:34.333Z",
+    "activeSW": {
+      "AC8195E69BF45427EDCF3B49C3C85B24": 1796705681337,
+      "AC81067FE6274C23213118550928FFC3": 1796705734333
+    }
   },
   "6282142532503": {
     "name": "darkness",
     "number": "6282142532503",
-    "reads": 83,
-    "reactions": 77,
-    "lastSeen": "2026-11-29T17:40:56.392Z",
-    "activeSW": {}
-  },
-  "6283137961488": {
-    "name": "Mfth",
-    "number": "6283137961488",
-    "reads": 76,
-    "reactions": 76,
-    "lastSeen": "2026-11-30T17:32:54.547Z",
-    "activeSW": {}
-  },
-  "6289637862698": {
-    "name": "zen",
-    "number": "6289637862698",
-    "reads": 76,
-    "reactions": 72,
-    "lastSeen": "2026-11-27T08:00:35.027Z",
-    "activeSW": {}
+    "reads": 89,
+    "reactions": 83,
+    "lastSeen": "2026-12-08T04:55:24.466Z",
+    "activeSW": {
+      "AC2F81356498E0639E0FDD1FA7482D7A": 1796705687179,
+      "ACD641D88AEE0D9E6E0B674C56E7E8E6": 1796705724466
+    }
   },
   "6282239841068": {
     "name": "yaya",
     "number": "6282239841068",
-    "reads": 74,
-    "reactions": 72,
-    "lastSeen": "2026-11-30T11:48:10.151Z",
-    "activeSW": {}
-  },
-  "6285246277215": {
-    "name": "정한",
-    "number": "6285246277215",
-    "reads": 80,
-    "reactions": 70,
-    "lastSeen": "2026-11-30T14:41:48.140Z",
-    "activeSW": {}
+    "reads": 83,
+    "reactions": 81,
+    "lastSeen": "2026-12-08T04:54:55.232Z",
+    "activeSW": {
+      "ACC9D255A5C06F903AFC055463BA36AC": 1796705695232
+    }
   },
   "6283833697404": {
     "name": "MJ",
     "number": "6283833697404",
-    "reads": 71,
-    "reactions": 67,
-    "lastSeen": "2026-11-30T11:26:03.462Z",
-    "activeSW": {}
+    "reads": 85,
+    "reactions": 81,
+    "lastSeen": "2026-12-08T04:54:57.673Z",
+    "activeSW": {
+      "AC1607BB955644F8DA7B46F2ACBEC09B": 1796705697673
+    }
   },
-  "60172160495": {
-    "name": "AldySensei",
-    "number": "60172160495",
-    "reads": 65,
-    "reactions": 61,
-    "lastSeen": "2026-11-29T11:23:40.348Z",
-    "activeSW": {}
+  "6287812372599": {
+    "name": "ZiiBa_Kadotani Anzu",
+    "number": "6287812372599",
+    "reads": 86,
+    "reactions": 81,
+    "lastSeen": "2026-12-08T04:55:06.733Z",
+    "activeSW": {
+      "A52497A963905721849A1BFEB5A51B38": 1796705681023,
+      "A53735F105BB74123A9702519AC97D76": 1796705706733
+    }
   },
-  "6281368074650": {
-    "name": "🔮",
-    "number": "6281368074650",
-    "reads": 60,
-    "reactions": 59,
-    "lastSeen": "2026-11-27T16:13:53.115Z",
-    "activeSW": {}
+  "6285246277215": {
+    "name": "정한",
+    "number": "6285246277215",
+    "reads": 91,
+    "reactions": 81,
+    "lastSeen": "2026-12-08T04:55:28.584Z",
+    "activeSW": {
+      "ACD396673FD0A8A6B29778C74D3B84FC": 1796705701143,
+      "AC6668AECD2C4B4088BFBB49DA660043": 1796705728584
+    }
+  },
+  "6283137961488": {
+    "name": "Mfth",
+    "number": "6283137961488",
+    "reads": 80,
+    "reactions": 80,
+    "lastSeen": "2026-12-08T04:55:25.672Z",
+    "activeSW": {
+      "AC007C14EDD0E307689E20A912F49656": 1796705685980,
+      "AC8CAC7A2AF15C8037FA11752C16638F": 1796705725672
+    }
   },
   "6287864841886": {
     "name": "Dyy",
     "number": "6287864841886",
-    "reads": 63,
-    "reactions": 59,
-    "lastSeen": "2026-11-30T14:24:36.846Z",
-    "activeSW": {}
+    "reads": 81,
+    "reactions": 77,
+    "lastSeen": "2026-12-08T05:44:25.495Z",
+    "activeSW": {
+      "AC5E5D7016B152267F2ACF2D005E2AAA": 1796705693825,
+      "AC58DAB0BF630E0D5A8A8E7AED59B0CA": 1796705702366,
+      "AC88E1089BDFBCD234572E2EA302974C": 1796705702417,
+      "AC2EFD61E62A14893E70AE2CEA7C187A": 1796705706411,
+      "ACB964B7F2A550BCE3F0EFC04294882C": 1796705708838,
+      "AC6D21AA288C4B99E5807A94C580F050": 1796705710806,
+      "AC2006BB6DC323B69D495F4BCD437D3B": 1796705711213,
+      "ACEBB8D318E241168111B1F48810F433": 1796705753641,
+      "AC92F9943B1361A564594BD996C39369": 1796708665495
+    }
+  },
+  "6289637862698": {
+    "name": "zen",
+    "number": "6289637862698",
+    "reads": 81,
+    "reactions": 77,
+    "lastSeen": "2026-12-08T07:11:41.383Z",
+    "activeSW": {
+      "AC0AF7A40651A7FA2BFD8AA75A5AB857": 1796705692277,
+      "ACC06ED601A9DE9DAB232B0592BD75C5": 1796707530573,
+      "AC68E0C202723D4AFA1F96D6227C0219": 1796713901383
+    }
+  },
+  "60172160495": {
+    "name": "AldySensei",
+    "number": "60172160495",
+    "reads": 74,
+    "reactions": 70,
+    "lastSeen": "2026-12-08T04:54:51.815Z",
+    "activeSW": {
+      "AC9CE9211794538FB48C90B10AA95E39": 1796705691815
+    }
   },
   "6285845490588": {
     "name": "ᵛᵒⁿ•𝗘𝗜𝗡𝗭𝗕𝗘𝗥𝗡",
     "number": "6285845490588",
+    "reads": 79,
+    "reactions": 69,
+    "lastSeen": "2026-12-08T08:43:38.057Z",
+    "activeSW": {
+      "AC8B368A60209605DF5BD8FE92202936": 1796705683615,
+      "ACDB41A6FFBD8F692228BF814D6C6E9B": 1796705705963,
+      "AC8DF68A1E9F33650731747316891CE7": 1796719418057
+    }
+  },
+  "6281368074650": {
+    "name": "🔮",
+    "number": "6281368074650",
     "reads": 68,
-    "reactions": 58,
-    "lastSeen": "2026-11-30T08:50:13.766Z",
-    "activeSW": {}
+    "reactions": 67,
+    "lastSeen": "2026-12-08T06:50:26.185Z",
+    "activeSW": {
+      "ACA299A001BEE2FB637B11A51FB1510E": 1796705692653,
+      "AC14A375759E2C5D3BD9402DEFBB21E2": 1796705699527,
+      "AC6CC365AB00E356EAF38AA6BDDBBC48": 1796705701288,
+      "ACF95F4534D111E65BD8BCF0B6EE4F91": 1796712626185
+    }
+  },
+  "62895346275224": {
+    "name": "Nanael",
+    "number": "62895346275224",
+    "reads": 76,
+    "reactions": 64,
+    "lastSeen": "2026-12-08T04:55:41.839Z",
+    "activeSW": {
+      "ACA1F69017DAFBA10804FE8980638018": 1796705696620,
+      "AC0A633BA0C9D68880FDEFCEBFBE1935": 1796705741839
+    }
+  },
+  "6283134844523": {
+    "name": "Anda Siapa?",
+    "number": "6283134844523",
+    "reads": 65,
+    "reactions": 64,
+    "lastSeen": "2026-12-08T04:55:43.323Z",
+    "activeSW": {
+      "A535E97350E422A93E999B63B8DE5B68": 1796705690116,
+      "A5F3996FCD321F051DD5842DE9B4DED5": 1796705697028,
+      "A5875A51176886AD0F0CF1836BBE64AA": 1796705726540,
+      "A5BB2255B46F2E6AF397E2E0CFC6A681": 1796705737907,
+      "A51F23506EDDB9379738F2D5484CDC46": 1796705743323
+    }
   },
   "6285624062667": {
     "name": "Vestia",
     "number": "6285624062667",
-    "reads": 57,
-    "reactions": 55,
-    "lastSeen": "2026-11-29T12:23:30.765Z",
-    "activeSW": {}
+    "reads": 64,
+    "reactions": 62,
+    "lastSeen": "2026-12-08T04:54:35.763Z",
+    "activeSW": {
+      "AC10002051298FE24FF99E4ABDE8ACA9": 1796705675763
+    }
   },
   "6285876248925": {
     "name": "Athanasia.",
     "number": "6285876248925",
-    "reads": 56,
+    "reads": 63,
+    "reactions": 62,
+    "lastSeen": "2026-12-08T04:54:40.013Z",
+    "activeSW": {
+      "A54E538B1E128E22115F39DB5C6994E9": 1796705680013
+    }
+  },
+  "6289667923162": {
+    "name": "Hen V2",
+    "number": "6289667923162",
+    "reads": 60,
+    "reactions": 60,
+    "lastSeen": "2026-12-08T08:32:04.718Z",
+    "activeSW": {
+      "AC8B70885C114CB2E7FED40FD27EC0DD": 1796718678374,
+      "AC84C83E0A0C1CFB940DA2542617E629": 1796718724718
+    }
+  },
+  "6285141357607": {
+    "name": "~",
+    "number": "6285141357607",
+    "reads": 61,
     "reactions": 55,
-    "lastSeen": "2026-11-30T10:09:45.137Z",
-    "activeSW": {}
+    "lastSeen": "2026-12-08T04:55:07.157Z",
+    "activeSW": {
+      "ACF065BA1B32B920283F97E43230B17A": 1796705690751,
+      "AC842493943D613ACAA9B3168FC3C1A3": 1796705703928,
+      "AC3D25E71CC16C50689616996DCD0E83": 1796705704352,
+      "ACE276A8C0F2ABE435C973553FC91848": 1796705707157
+    }
   },
   "6288742843562": {
     "name": "Jju, sä oot mun ❤️💐",
@@ -377,138 +640,113 @@
     "lastSeen": "2026-11-27T08:00:15.062Z",
     "activeSW": {}
   },
-  "62895346275224": {
-    "name": "Nanael",
-    "number": "62895346275224",
-    "reads": 66,
+  "6281349600400": {
+    "name": "Liam",
+    "number": "6281349600400",
+    "reads": 60,
     "reactions": 54,
-    "lastSeen": "2026-11-30T10:09:31.183Z",
-    "activeSW": {}
-  },
-  "6289667923162": {
-    "name": "Hen V2",
-    "number": "6289667923162",
-    "reads": 50,
-    "reactions": 50,
-    "lastSeen": "2026-12-02T05:43:08.690Z",
+    "lastSeen": "2026-12-08T04:54:39.487Z",
     "activeSW": {
-      "AC87ADB03BED7A5C67F5F235CD2A3189": 1796188877277,
-      "ACE58CB09BD51D6E3F8589D613A75792": 1796188888159,
-      "AC246D3FDF93B5CAEDDA83CD149835DD": 1796188893183,
-      "AC4A3F1A2CF7A8E7E5106D6F014A7F9F": 1796188895402,
-      "AC1054838C8033D44C4146773DEDFCB2": 1796188898068,
-      "ACE577B930BD950A0D6E3BC8800E208F": 1796188899096,
-      "AC7186E2C7FEF89219005279D818B0FA": 1796189089619,
-      "ACAB6F9FEE9A8CD651C47CCC40EDDA8E": 1796189100378,
-      "AC71D70578A8410E10BB3BC46406BC89": 1796189158875,
-      "AC19363F277409124507AE23989DC3BA": 1796189209120,
-      "AC48A8471C0160FF0086D1FB4A4A0A28": 1796189216018,
-      "AC2B1F30D948CB16F29A7E429EA046CC": 1796189216046,
-      "ACBF0054193B183B3AC357CEBE1A7D25": 1796189221656,
-      "ACFFF666450E7DAE51EC1F2ACB0BAD29": 1796189310496,
-      "AC167125A3366AB8DC2ACF834E63136C": 1796189379276,
-      "AC4B1DDCE960D2F2E42A1BF5549E6902": 1796189564125,
-      "AC1BEB915BC3EBDE57CABB304B204A02": 1796189585034,
-      "AC7D02225D960BF54A2A233F41702A72": 1796190187642,
-      "AC2FC8DE960CF88B23763471842D838E": 1796190188690
+      "ACADBFC15091882F3C7857A3A9E54A33": 1796705679487
     }
-  },
-  "6285141357607": {
-    "name": "GHEA FEBRINGYANA TOII",
-    "number": "6285141357607",
-    "reads": 55,
-    "reactions": 49,
-    "lastSeen": "2026-11-30T04:45:24.519Z",
-    "activeSW": {}
   },
   "62882020696316": {
     "name": "lee",
     "number": "62882020696316",
-    "reads": 49,
-    "reactions": 48,
-    "lastSeen": "2026-11-28T14:18:00.625Z",
-    "activeSW": {}
-  },
-  "6281349600400": {
-    "name": "Liam",
-    "number": "6281349600400",
-    "reads": 53,
-    "reactions": 47,
-    "lastSeen": "2026-12-02T05:21:34.749Z",
+    "reads": 54,
+    "reactions": 53,
+    "lastSeen": "2026-12-08T04:56:06.272Z",
     "activeSW": {
-      "ACD91D05A53517B1ED640BF91E632C3D": 1796188894749
+      "ACD1AD791803075366214C2B803F7979": 1796705695969,
+      "AC16B3D3BB66F95E605DBEC5D5C38585": 1796705766272
     }
-  },
-  "6283134844523": {
-    "name": "Anda Siapa?",
-    "number": "6283134844523",
-    "reads": 41,
-    "reactions": 40,
-    "lastSeen": "2026-11-30T12:41:24.398Z",
-    "activeSW": {}
-  },
-  "6289608959040": {
-    "name": "ndhlaa",
-    "number": "6289608959040",
-    "reads": 38,
-    "reactions": 38,
-    "lastSeen": "2026-11-27T17:10:11.520Z",
-    "activeSW": {}
-  },
-  "6281356196476": {
-    "name": "Naomi",
-    "number": "6281356196476",
-    "reads": 41,
-    "reactions": 38,
-    "lastSeen": "2026-11-30T17:33:50.281Z",
-    "activeSW": {}
-  },
-  "6281337711694": {
-    "name": "S",
-    "number": "6281337711694",
-    "reads": 39,
-    "reactions": 37,
-    "lastSeen": "2026-11-30T15:12:56.196Z",
-    "activeSW": {}
   },
   "6282228431883": {
     "name": "Ikyysigmax",
     "number": "6282228431883",
-    "reads": 37,
-    "reactions": 36,
-    "lastSeen": "2026-11-30T13:36:15.778Z",
-    "activeSW": {}
-  },
-  "6287793006207": {
-    "name": "....",
-    "number": "6287793006207",
-    "reads": 34,
-    "reactions": 33,
-    "lastSeen": "2026-11-24T09:24:35.425Z",
-    "activeSW": {}
-  },
-  "6282346376365": {
-    "name": "a.nrwnsrkndwlndri._",
-    "number": "6282346376365",
-    "reads": 36,
-    "reactions": 32,
-    "lastSeen": "2026-11-28T09:34:06.153Z",
+    "reads": 45,
+    "reactions": 44,
+    "lastSeen": "2026-12-04T10:54:03.568Z",
     "activeSW": {}
   },
   "6281326870686": {
     "name": "ге kу",
     "number": "6281326870686",
-    "reads": 34,
-    "reactions": 32,
-    "lastSeen": "2026-11-30T15:16:30.924Z",
+    "reads": 44,
+    "reactions": 42,
+    "lastSeen": "2026-12-04T17:32:59.824Z",
     "activeSW": {}
+  },
+  "6281337711694": {
+    "name": "S",
+    "number": "6281337711694",
+    "reads": 43,
+    "reactions": 41,
+    "lastSeen": "2026-12-08T04:55:50.575Z",
+    "activeSW": {
+      "AC9DE9F730DF89B21BB91FEF0AE02338": 1796705695550,
+      "ACF1D6D22BC835385B83A9701CBBECE5": 1796705750575
+    }
+  },
+  "6281356196476": {
+    "name": "Naomi",
+    "number": "6281356196476",
+    "reads": 43,
+    "reactions": 40,
+    "lastSeen": "2026-12-08T04:55:07.287Z",
+    "activeSW": {
+      "A5588C1AF6110160AC94C57634A0A52E": 1796705699305,
+      "A5E1BC98537B18EDA39A8B0DA44AA9E0": 1796705707287
+    }
+  },
+  "6289608959040": {
+    "name": "ndhlaa",
+    "number": "6289608959040",
+    "reads": 40,
+    "reactions": 40,
+    "lastSeen": "2026-12-08T04:55:07.351Z",
+    "activeSW": {
+      "A5B3D24835CA252004632A3D8E7868BA": 1796705682886,
+      "A524AB185C8B19799E8F9CFB53D5F0C9": 1796705707351
+    }
+  },
+  "6287793006207": {
+    "name": "....",
+    "number": "6287793006207",
+    "reads": 39,
+    "reactions": 38,
+    "lastSeen": "2026-12-08T05:01:33.685Z",
+    "activeSW": {
+      "b425c5c0-6845-486b-8e1f-50e5650cd26c": 1796705700299,
+      "AC371E1AAA02A2CDDA02A8350C73F286": 1796705702958,
+      "AC9265240791ED18E78A194CB4F5BAE1": 1796706093685
+    }
   },
   "6282297242178": {
     "name": "hy!niurae",
     "number": "6282297242178",
-    "reads": 30,
-    "reactions": 29,
-    "lastSeen": "2026-11-28T11:05:55.365Z",
+    "reads": 36,
+    "reactions": 35,
+    "lastSeen": "2026-12-08T04:54:58.628Z",
+    "activeSW": {
+      "ACC18E6AC4F8316AEF440FB4A012A8D4": 1796705675140,
+      "ACA0B783062542D3116815F99CFDF322": 1796705698628
+    }
+  },
+  "6282346376365": {
+    "name": "a.nrwnsrkndwlndri._",
+    "number": "6282346376365",
+    "reads": 38,
+    "reactions": 34,
+    "lastSeen": "2026-12-04T10:22:04.962Z",
+    "activeSW": {}
+  },
+  "6283841631278": {
+    "name": "BIMA🧐🧐",
+    "number": "6283841631278",
+    "reads": 28,
+    "reactions": 28,
+    "lastSeen": "2026-12-05T02:59:40.351Z",
     "activeSW": {}
   },
   "6289672284933": {
@@ -519,37 +757,54 @@
     "lastSeen": "2026-11-29T16:57:44.317Z",
     "activeSW": {}
   },
-  "6285846832214": {
-    "name": "iyazaan",
-    "number": "6285846832214",
-    "reads": 25,
-    "reactions": 25,
-    "lastSeen": "2026-11-28T18:14:57.510Z",
-    "activeSW": {}
-  },
-  "6281973145146": {
-    "name": "𝘿𝙚𝙡𝙩𝙖 Z1",
-    "number": "6281973145146",
-    "reads": 27,
-    "reactions": 24,
-    "lastSeen": "2026-11-16T04:25:34.199Z",
-    "activeSW": {}
-  },
   "6282277708591": {
     "name": "munawirahmadr",
     "number": "6282277708591",
-    "reads": 24,
-    "reactions": 24,
-    "lastSeen": "2026-11-28T16:05:41.502Z",
+    "reads": 27,
+    "reactions": 27,
+    "lastSeen": "2026-12-03T05:43:24.820Z",
     "activeSW": {}
+  },
+  "6285846832214": {
+    "name": "iyazaan",
+    "number": "6285846832214",
+    "reads": 27,
+    "reactions": 27,
+    "lastSeen": "2026-12-08T04:54:46.826Z",
+    "activeSW": {
+      "AC118C5A004A4B5C8CD1AC9B372BB25F": 1796705686826
+    }
   },
   "6281527116245": {
     "name": "Liu Jing (刘静)",
     "number": "6281527116245",
-    "reads": 24,
-    "reactions": 23,
-    "lastSeen": "2026-11-28T18:41:13.523Z",
-    "activeSW": {}
+    "reads": 27,
+    "reactions": 26,
+    "lastSeen": "2026-12-08T04:54:37.911Z",
+    "activeSW": {
+      "AC3808A9D22376114900BDD31E5397BA": 1796705677911
+    }
+  },
+  "6281973145146": {
+    "name": "𝘿𝙚𝙡𝙩𝙖 Z1",
+    "number": "6281973145146",
+    "reads": 29,
+    "reactions": 26,
+    "lastSeen": "2026-12-08T04:54:41.998Z",
+    "activeSW": {
+      "AC38777CCDBE2D348E596F2EA7B2F111": 1796705681998
+    }
+  },
+  "6285714738465": {
+    "name": "~tannrdn",
+    "number": "6285714738465",
+    "reads": 26,
+    "reactions": 25,
+    "lastSeen": "2026-12-08T04:56:01.005Z",
+    "activeSW": {
+      "AC9445E7B68D00F7D217CF24FA82C715": 1796705741536,
+      "AC721E7349FF8B0CE274DA736B5B6828": 1796705761005
+    }
   },
   "6281353726941": {
     "name": "Ikell ♪",
@@ -570,9 +825,25 @@
   "62895359467829": {
     "name": "Tisna",
     "number": "62895359467829",
+    "reads": 22,
+    "reactions": 22,
+    "lastSeen": "2026-12-02T09:19:48.096Z",
+    "activeSW": {}
+  },
+  "6285835809302": {
+    "name": "ca1",
+    "number": "6285835809302",
     "reads": 21,
     "reactions": 21,
-    "lastSeen": "2026-11-30T02:08:43.082Z",
+    "lastSeen": "2026-12-04T08:42:21.612Z",
+    "activeSW": {}
+  },
+  "6289502599767": {
+    "name": "Alyaa_SMKN6 Purworejo",
+    "number": "6289502599767",
+    "reads": 24,
+    "reactions": 21,
+    "lastSeen": "2026-12-05T05:09:47.250Z",
     "activeSW": {}
   },
   "6285283487456": {
@@ -583,20 +854,12 @@
     "lastSeen": "2026-09-27T10:38:32.028Z",
     "activeSW": {}
   },
-  "6283841631278": {
-    "name": "BIMA🧐🧐",
-    "number": "6283841631278",
-    "reads": 20,
-    "reactions": 20,
-    "lastSeen": "2026-11-29T11:34:44.987Z",
-    "activeSW": {}
-  },
-  "6285714738465": {
-    "name": "RenzZ~",
-    "number": "6285714738465",
-    "reads": 21,
-    "reactions": 20,
-    "lastSeen": "2026-11-30T22:08:03.890Z",
+  "6285778517902": {
+    "name": "Stephanie Floriska",
+    "number": "6285778517902",
+    "reads": 19,
+    "reactions": 19,
+    "lastSeen": "2026-12-02T21:51:23.820Z",
     "activeSW": {}
   },
   "6288976937350": {
@@ -607,29 +870,18 @@
     "lastSeen": "2026-10-24T05:04:07.685Z",
     "activeSW": {}
   },
-  "6289502599767": {
-    "name": "~𝒶𝓁𝓎𝒶𝒶🍓",
-    "number": "6289502599767",
-    "reads": 21,
-    "reactions": 18,
-    "lastSeen": "2026-11-24T09:24:40.633Z",
-    "activeSW": {}
-  },
-  "6285835809302": {
-    "name": "ca1",
-    "number": "6285835809302",
-    "reads": 18,
-    "reactions": 18,
-    "lastSeen": "2026-11-30T05:01:11.806Z",
-    "activeSW": {}
-  },
-  "6285778517902": {
-    "name": "Stephanie Floriska",
-    "number": "6285778517902",
-    "reads": 17,
-    "reactions": 17,
-    "lastSeen": "2026-11-28T04:34:56.676Z",
-    "activeSW": {}
+  "6285361981109": {
+    "name": "RILL",
+    "number": "6285361981109",
+    "reads": 16,
+    "reactions": 16,
+    "lastSeen": "2026-12-08T04:55:47.440Z",
+    "activeSW": {
+      "3EB0E84555ADD50AAC3673": 1796705680697,
+      "ACE105481025788B812EEECD1FAAFE05": 1796705696678,
+      "AC385C467ECA860B74C3141F26F9988B": 1796705741614,
+      "ACFCA5D40F0422BA83963D650344955E": 1796705747440
+    }
   },
   "628972241704": {
     "name": "Milim Nava",
@@ -637,6 +889,22 @@
     "reads": 15,
     "reactions": 15,
     "lastSeen": "2026-11-30T17:12:25.636Z",
+    "activeSW": {}
+  },
+  "6281272756969": {
+    "name": "ennécy୨ৎ",
+    "number": "6281272756969",
+    "reads": 15,
+    "reactions": 15,
+    "lastSeen": "2026-12-04T06:36:55.432Z",
+    "activeSW": {}
+  },
+  "6281259313838": {
+    "name": "My Name Is Mhy.",
+    "number": "6281259313838",
+    "reads": 15,
+    "reactions": 15,
+    "lastSeen": "2026-12-04T13:50:55.479Z",
     "activeSW": {}
   },
   "6283174681433": {
@@ -647,14 +915,6 @@
     "lastSeen": "2026-11-16T04:25:40.572Z",
     "activeSW": {}
   },
-  "6281259313838": {
-    "name": "My Name Is Mhy.",
-    "number": "6281259313838",
-    "reads": 14,
-    "reactions": 14,
-    "lastSeen": "2026-11-28T11:20:16.133Z",
-    "activeSW": {}
-  },
   "6282395095605": {
     "name": "Mofu",
     "number": "6282395095605",
@@ -663,13 +923,23 @@
     "lastSeen": "2026-11-30T10:00:22.182Z",
     "activeSW": {}
   },
-  "6281272756969": {
-    "name": "ennécy୨ৎ",
-    "number": "6281272756969",
+  "6281263867008": {
+    "name": "nopen.",
+    "number": "6281263867008",
     "reads": 13,
     "reactions": 13,
-    "lastSeen": "2026-11-30T10:19:43.946Z",
+    "lastSeen": "2026-12-03T01:04:05.609Z",
     "activeSW": {}
+  },
+  "6285163699722": {
+    "name": "Zibran",
+    "number": "6285163699722",
+    "reads": 12,
+    "reactions": 12,
+    "lastSeen": "2026-12-08T04:54:51.386Z",
+    "activeSW": {
+      "A5B32452907A54A5F75BC4AABFC9193F": 1796705691386
+    }
   },
   "6285159438825": {
     "name": "Hen V4",
@@ -687,6 +957,14 @@
     "lastSeen": "2026-11-25T04:53:23.629Z",
     "activeSW": {}
   },
+  "6285954745105": {
+    "name": "Airlangga Satria Pratama",
+    "number": "6285954745105",
+    "reads": 11,
+    "reactions": 11,
+    "lastSeen": "2026-12-02T21:51:26.062Z",
+    "activeSW": {}
+  },
   "6285326821295": {
     "name": "Sevenfold",
     "number": "6285326821295",
@@ -695,20 +973,12 @@
     "lastSeen": "2026-11-27T08:00:13.010Z",
     "activeSW": {}
   },
-  "6285954745105": {
-    "name": "Airlangga Satria Pratama",
-    "number": "6285954745105",
+  "6288272217018": {
+    "name": "Reader",
+    "number": "6288272217018",
     "reads": 10,
     "reactions": 10,
-    "lastSeen": "2026-11-27T10:32:30.946Z",
-    "activeSW": {}
-  },
-  "6281263867008": {
-    "name": "nopen.",
-    "number": "6281263867008",
-    "reads": 10,
-    "reactions": 10,
-    "lastSeen": "2026-11-30T04:07:37.569Z",
+    "lastSeen": "2026-12-05T12:20:41.440Z",
     "activeSW": {}
   },
   "6282219052392": {
@@ -719,14 +989,6 @@
     "lastSeen": "2026-10-04T08:09:52.751Z",
     "activeSW": {}
   },
-  "6288272217018": {
-    "name": "Reader",
-    "number": "6288272217018",
-    "reads": 9,
-    "reactions": 9,
-    "lastSeen": "2026-11-14T00:46:45.606Z",
-    "activeSW": {}
-  },
   "6283866511317": {
     "name": "( 𝗫𝗫𝗜𝗫.𝗩𝗜 )  Dynasty — : : Lulu : : 优雅\nImperial Regalicy  —",
     "number": "6283866511317",
@@ -734,6 +996,25 @@
     "reactions": 9,
     "lastSeen": "2026-11-25T01:34:27.528Z",
     "activeSW": {}
+  },
+  "6287813185842": {
+    "name": "nkai",
+    "number": "6287813185842",
+    "reads": 10,
+    "reactions": 9,
+    "lastSeen": "2026-12-04T09:22:43.558Z",
+    "activeSW": {}
+  },
+  "6285325621201": {
+    "name": "Nurmila Harli",
+    "number": "6285325621201",
+    "reads": 9,
+    "reactions": 9,
+    "lastSeen": "2026-12-08T04:55:34.267Z",
+    "activeSW": {
+      "d0ef5d1f-35f1-4ff1-8798-ee3f9b6e10bf": 1796705730304,
+      "ACA7EA36FB3232868A78875396CD9F30": 1796705734267
+    }
   },
   "6289677517538": {
     "name": "Rifqi Haidar",
@@ -754,10 +1035,22 @@
   "62895320636736": {
     "name": "Agin",
     "number": "62895320636736",
-    "reads": 7,
-    "reactions": 7,
-    "lastSeen": "2026-11-11T16:44:13.202Z",
-    "activeSW": {}
+    "reads": 8,
+    "reactions": 8,
+    "lastSeen": "2026-12-08T04:54:42.439Z",
+    "activeSW": {
+      "ACA288AD238599EDDAD8A4F9C379397D": 1796705682439
+    }
+  },
+  "62882007454295": {
+    "name": "osama",
+    "number": "62882007454295",
+    "reads": 8,
+    "reactions": 8,
+    "lastSeen": "2026-12-08T04:54:48.927Z",
+    "activeSW": {
+      "AC3DF84CAAE3CF71EECA4987F1BFEF49": 1796705688927
+    }
   },
   "628116361003": {
     "name": "Munawir_Ahmadr",
@@ -775,45 +1068,15 @@
     "lastSeen": "2026-11-27T12:16:04.452Z",
     "activeSW": {}
   },
-  "6285325621201": {
-    "name": "Nurmila Harli",
-    "number": "6285325621201",
-    "reads": 7,
-    "reactions": 7,
-    "lastSeen": "2026-11-28T03:42:02.197Z",
-    "activeSW": {}
-  },
-  "6285163699722": {
-    "name": "Zibran",
-    "number": "6285163699722",
-    "reads": 7,
-    "reactions": 7,
-    "lastSeen": "2026-11-28T06:01:16.741Z",
-    "activeSW": {}
-  },
-  "62882007454295": {
-    "name": "osama",
-    "number": "62882007454295",
-    "reads": 7,
-    "reactions": 7,
-    "lastSeen": "2026-11-29T10:31:14.066Z",
-    "activeSW": {}
-  },
   "6289666467284": {
     "name": "Fahrurozi",
     "number": "6289666467284",
-    "reads": 6,
-    "reactions": 6,
-    "lastSeen": "2026-11-30T21:55:39.759Z",
-    "activeSW": {}
-  },
-  "6287813185842": {
-    "name": "s",
-    "number": "6287813185842",
-    "reads": 6,
-    "reactions": 5,
-    "lastSeen": "2026-10-27T11:26:35.035Z",
-    "activeSW": {}
+    "reads": 7,
+    "reactions": 7,
+    "lastSeen": "2026-12-08T04:54:43.276Z",
+    "activeSW": {
+      "A5A4B7022E36AB9F33F959130FEF56EA": 1796705683276
+    }
   },
   "62881012153880": {
     "name": "stututu",
@@ -822,6 +1085,17 @@
     "reactions": 5,
     "lastSeen": "2026-11-30T22:49:54.512Z",
     "activeSW": {}
+  },
+  "6283153755611": {
+    "name": "saytya",
+    "number": "6283153755611",
+    "reads": 5,
+    "reactions": 5,
+    "lastSeen": "2026-12-08T04:55:01.204Z",
+    "activeSW": {
+      "AC7002D3C65B6A4ACA63F4A4B13932E2": 1796705698210,
+      "AC4AD446541D854228F5D6B6CDFB6104": 1796705701204
+    }
   },
   "6285651214635": {
     "name": "セリーナ",
@@ -863,13 +1137,17 @@
     "lastSeen": "2026-11-16T04:25:27.588Z",
     "activeSW": {}
   },
-  "6283153755611": {
-    "name": "saytya",
-    "number": "6283153755611",
+  "6282161429908": {
+    "name": "Shiyan Store ID",
+    "number": "6282161429908",
     "reads": 3,
     "reactions": 3,
-    "lastSeen": "2026-11-29T12:14:31.325Z",
-    "activeSW": {}
+    "lastSeen": "2026-12-08T04:55:38.734Z",
+    "activeSW": {
+      "3EB083CF8248B8B86C9B6E": 1796705723304,
+      "3EB0D84FCFC295535D96D3": 1796705726904,
+      "3EB0968834AC8BD1719A6E": 1796705738734
+    }
   },
   "192706760442045": {
     "name": "Unknown",
@@ -933,6 +1211,22 @@
     "reads": 2,
     "reactions": 2,
     "lastSeen": "2026-11-25T11:55:18.142Z",
+    "activeSW": {}
+  },
+  "18258961472": {
+    "name": "Anda Siapa??",
+    "number": "18258961472",
+    "reads": 2,
+    "reactions": 2,
+    "lastSeen": "2026-12-03T02:30:02.726Z",
+    "activeSW": {}
+  },
+  "6283834428873": {
+    "name": "Aii",
+    "number": "6283834428873",
+    "reads": 6,
+    "reactions": 2,
+    "lastSeen": "2026-12-04T03:27:04.691Z",
     "activeSW": {}
   },
   "6285188349341": {
@@ -1007,14 +1301,6 @@
     "lastSeen": "2026-11-14T00:46:23.859Z",
     "activeSW": {}
   },
-  "18258961472": {
-    "name": "Anda Siapa??",
-    "number": "18258961472",
-    "reads": 1,
-    "reactions": 1,
-    "lastSeen": "2026-11-14T00:46:38.830Z",
-    "activeSW": {}
-  },
   "6285253605899": {
     "name": "ㅤ",
     "number": "6285253605899",
@@ -1047,14 +1333,6 @@
     "lastSeen": "2026-11-29T16:59:04.795Z",
     "activeSW": {}
   },
-  "6283834428873": {
-    "name": "Aii",
-    "number": "6283834428873",
-    "reads": 5,
-    "reactions": 1,
-    "lastSeen": "2026-11-30T10:39:05.723Z",
-    "activeSW": {}
-  },
   "6281385846955": {
     "name": "VINN",
     "number": "6281385846955",
@@ -1071,6 +1349,14 @@
     "lastSeen": "2026-11-30T16:49:29.538Z",
     "activeSW": {}
   },
+  "6285784849423": {
+    "name": "La Razón del Código",
+    "number": "6285784849423",
+    "reads": 1,
+    "reactions": 1,
+    "lastSeen": "2026-12-02T11:03:34.184Z",
+    "activeSW": {}
+  },
   "6283877605724": {
     "name": "Rizi",
     "number": "6283877605724",
@@ -1080,13 +1366,13 @@
     "activeSW": {}
   },
   "_emojiStats": {
-    "🐠": 996,
-    "🐟": 1037,
-    "🐬": 983,
-    "🦈": 1004,
-    "🐳": 1047,
-    "🐡": 1043,
-    "🐙": 999,
-    "🐋": 1021
+    "🐠": 1118,
+    "🐟": 1148,
+    "🐬": 1094,
+    "🦈": 1114,
+    "🐳": 1149,
+    "🐡": 1157,
+    "🐙": 1083,
+    "🐋": 1146
   }
 }

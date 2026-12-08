@@ -1,14 +1,14 @@
 {
-  "A50D0AC7142232BA9C3868204D0E9518": {
-    "id": "A50D0AC7142232BA9C3868204D0E9518",
+  "A5B32452907A54A5F75BC4AABFC9193F": {
+    "id": "A5B32452907A54A5F75BC4AABFC9193F",
     "sender": "6285163699722@s.whatsapp.net",
     "name": "Zibran",
-    "type": "videoMessage",
-    "arrivedAt": "2026-11-28T06:01:04.108Z",
+    "type": "conversation",
+    "arrivedAt": "2026-12-08T04:54:32.270Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🐡",
+    "emoji": "🐠",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285163699722",
@@ -17,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285163699722@s.whatsapp.net",
       "fromMe": false,
-      "id": "A50D0AC7142232BA9C3868204D0E9518",
+      "id": "A5B32452907A54A5F75BC4AABFC9193F",
       "participant": "205170688397425@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-28T06:41:17.739Z",
+    "updatedAt": "2026-12-08T04:54:51.389Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285163699722@s.whatsapp.net",
         "fromMe": false,
-        "id": "A50D0AC7142232BA9C3868204D0E9518",
+        "id": "A5B32452907A54A5F75BC4AABFC9193F",
         "participant": "205170688397425@lid",
         "addressingMode": "lid"
       },
@@ -35,13 +35,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285163699722@s.whatsapp.net",
         "fromMe": false,
-        "id": "A50D0AC7142232BA9C3868204D0E9518",
+        "id": "A5B32452907A54A5F75BC4AABFC9193F",
         "participant": "6285163699722@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-28T06:01:16.749Z",
-    "deleted": true,
-    "deletedAt": "2026-11-28T06:41:17.739Z"
+    "processedAt": "2026-12-08T04:54:51.389Z"
   }
 }
