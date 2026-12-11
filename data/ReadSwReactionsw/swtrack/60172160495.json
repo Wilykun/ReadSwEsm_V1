@@ -1,14 +1,14 @@
 {
-  "AC9CE9211794538FB48C90B10AA95E39": {
-    "id": "AC9CE9211794538FB48C90B10AA95E39",
+  "AC6612DF73B91EB2B29FD093883F7B09": {
+    "id": "AC6612DF73B91EB2B29FD093883F7B09",
     "sender": "60172160495@s.whatsapp.net",
     "name": "AldySensei",
-    "type": "conversation",
-    "arrivedAt": "2026-12-08T04:54:34.870Z",
+    "type": "imageMessage",
+    "arrivedAt": "2026-12-09T07:55:08.630Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🐳",
+    "emoji": "🐙",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "60172160495",
@@ -16,17 +16,17 @@
     "messageKey": {
       "remoteJid": "status@broadcast",
       "fromMe": false,
-      "id": "AC9CE9211794538FB48C90B10AA95E39",
+      "id": "AC6612DF73B91EB2B29FD093883F7B09",
       "participant": "67066115670033@lid",
       "participantUsername": "aldysensei",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-12-08T04:54:51.817Z",
+    "updatedAt": "2026-12-09T07:55:19.866Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "fromMe": false,
-        "id": "AC9CE9211794538FB48C90B10AA95E39",
+        "id": "AC6612DF73B91EB2B29FD093883F7B09",
         "participant": "67066115670033@lid",
         "participantUsername": "aldysensei",
         "addressingMode": "lid"
@@ -34,12 +34,12 @@
       {
         "remoteJid": "status@broadcast",
         "fromMe": false,
-        "id": "AC9CE9211794538FB48C90B10AA95E39",
+        "id": "AC6612DF73B91EB2B29FD093883F7B09",
         "participant": "60172160495@s.whatsapp.net",
         "participantUsername": "aldysensei",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-12-08T04:54:51.817Z"
+    "processedAt": "2026-12-09T07:55:19.866Z"
   }
 }

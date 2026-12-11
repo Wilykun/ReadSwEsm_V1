@@ -8,7 +8,7 @@
 ════════════════════════════════════════════════════════════════════════
   FILE     : infoerror.txt
   Bot      : Wily Bot
-  Update   : 08/12/2026, 08.14.37  (realtime — diperbarui otomatis setiap ada error)
+  Update   : 11/12/2026, 04.49.40  (realtime — diperbarui otomatis setiap ada error)
 ════════════════════════════════════════════════════════════════════════
 
   RINGKASAN
@@ -26,21 +26,21 @@
 │  #001  —  AutoSholat
 ├┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 │  PESAN ERROR
-│  [AutoSholat] Audio pakai sumber cadangan (Wikimedia Commons).
+│  [AutoSholat] Audio pakai cache lokal (semua sumber gagal).
 │
 │  DETAIL
 │  Sumber      : AutoSholat
 │  Frekuensi   : 1x (baru terjadi)
-│  Pertama     : 08/12/2026, 08.14.37
-│  Terakhir    : 08/12/2026, 08.14.37
+│  Pertama     : 11/12/2026, 04.49.40
+│  Terakhir    : 11/12/2026, 04.49.40
 │
 │  STACK TRACE (3 baris pertama)
-│  ▶  Error: [AutoSholat] Audio pakai sumber cadangan (Wikimedia Commons).
+│  ▶  Error: [AutoSholat] Audio pakai cache lokal (semua sumber gagal).
 │     at console.error (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/index.js:343:27)
-│     at Module.ambilAudioAdzan (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/SEMUA_FITUR/setting/autosholat.js?t=1793452770426.2114:427:21)
+│     at Module.ambilAudioAdzan (file:///home/hatch/workspace/readswesm-v2/ReadSwEsm_V1-ReadSwEsm_V2/SEMUA_FITUR/setting/autosholat.js?t=1793452770426.2114:440:25)
 └───────────────────────────────────────────────────────────────────────
 
 ════════════════════════════════════════════════════════════════════════
   End of Report  —  Total: 1 jenis, 1 kejadian
-  Terakhir diperbarui: 08/12/2026, 08.14.37
+  Terakhir diperbarui: 11/12/2026, 04.49.40
 ════════════════════════════════════════════════════════════════════════

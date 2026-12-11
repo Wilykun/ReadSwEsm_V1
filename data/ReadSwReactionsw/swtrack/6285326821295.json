@@ -1,14 +1,14 @@
 {
-  "AC4A91C69DAB13609CFA6E2636BE04B8": {
-    "id": "AC4A91C69DAB13609CFA6E2636BE04B8",
+  "AC483B9FB187E4B2121508320B691322": {
+    "id": "AC483B9FB187E4B2121508320B691322",
     "sender": "6285326821295@s.whatsapp.net",
     "name": "Sevenfold",
-    "type": "imageMessage",
-    "arrivedAt": "2026-11-27T08:00:10.993Z",
+    "type": "videoMessage",
+    "arrivedAt": "2026-12-11T00:18:17.828Z",
     "read": true,
     "reacted": true,
     "reactionExpected": true,
-    "emoji": "🦈",
+    "emoji": "🐬",
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285326821295",
@@ -17,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285326821295@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC4A91C69DAB13609CFA6E2636BE04B8",
+      "id": "AC483B9FB187E4B2121508320B691322",
       "participant": "47815887736878@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-11-27T08:00:13.012Z",
+    "updatedAt": "2026-12-11T00:18:35.187Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285326821295@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC4A91C69DAB13609CFA6E2636BE04B8",
+        "id": "AC483B9FB187E4B2121508320B691322",
         "participant": "47815887736878@lid",
         "addressingMode": "lid"
       },
@@ -35,11 +35,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285326821295@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC4A91C69DAB13609CFA6E2636BE04B8",
+        "id": "AC483B9FB187E4B2121508320B691322",
         "participant": "6285326821295@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-11-27T08:00:13.012Z"
+    "processedAt": "2026-12-11T00:18:35.186Z"
   }
 }

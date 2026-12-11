@@ -45,12 +45,47 @@ function ytdlpCookieFlag() {
     return fs.existsSync(p) ? ` --cookies "${p}"` : '';
 }
 
+// YouTube berkala mengubah cara streamingnya dan yt-dlp lama bisa mendadak tidak menemukan format sama sekali seperti saat eksperimen SABR-only menyembunyikan format client android pada versi 2026.10.26, jadi binary yang sudah ada tetap dicek pembaruannya seminggu sekali lewat mekanisme update bawaan yt-dlp dan kegagalan update tidak pernah menggagalkan perintah yang sedang jalan.
+async function maybeUpdateYtdlp(ytdlpBin) {
+    const stamp = path.join(path.dirname(ytdlpBin), '.yt-dlp-update-check');
+    try {
+        const last = fs.existsSync(stamp) ? fs.statSync(stamp).mtimeMs : 0;
+        if (Date.now() - last < 7 * 24 * 60 * 60 * 1000) return;
+        await new Promise((resolve) => {
+            exec(`"${ytdlpBin}" -U`, { timeout: 180000 }, () => resolve());
+        });
+        fs.writeFileSync(stamp, new Date().toISOString());
+    } catch (_) {}
+}
+
+// Bila client android ditolak YouTube atau formatnya disembunyikan eksperimen streaming, percobaan diulang sekali memakai client bawaan yt-dlp yang terbukti tetap mendapat daftar format, sedangkan error lain langsung diteruskan apa adanya supaya tidak ada unduhan dobel yang sia-sia.
+function execYtdlpClientFallback(buildCmd, timeoutMs) {
+    const attempt = (client) => new Promise((resolve, reject) => {
+        exec(buildCmd(client), { timeout: timeoutMs }, (err, stdout, stderr) => {
+            if (err) return reject(new Error(parseYtdlpError(stderr, err.message)));
+            resolve(stdout);
+        });
+    });
+    return attempt('android').catch((e) => {
+        if (!/no video formats|requested format is not available|sign in to confirm/i.test(e.message || '')) throw e;
+        console.warn('[YT-DLP] Client android gagal, mencoba client bawaan yt-dlp...');
+        return attempt('');
+    });
+}
+
+function ytClientArg(client) {
+    return client ? ` --extractor-args "youtube:player_client=${client}"` : '';
+}
+
 async function ensureYtdlp(hisoka, m, tolak) {
     const binDir   = path.join(process.cwd(), 'bin');
     const ytdlpBin = path.join(binDir, 'yt-dlp');
 
     if (!fs.existsSync(binDir)) fs.mkdirSync(binDir, { recursive: true });
-    if (fs.existsSync(ytdlpBin)) return ytdlpBin;
+    if (fs.existsSync(ytdlpBin)) {
+        await maybeUpdateYtdlp(ytdlpBin);
+        return ytdlpBin;
+    }
 
     console.log('\x1b[33m[YT-DLP] Binary tidak ditemukan, mengunduh otomatis...\x1b[39m');
 
@@ -193,12 +228,10 @@ async function handleYtmp3(hisoka, m, query, ctx) {
 
     const ytdlpBin = await ensureYtdlp(hisoka, m, tolak);
 
-    const metaRaw = await new Promise((resolve, reject) => {
-        exec(`"${ytdlpBin}" --no-check-certificate --extractor-args "youtube:player_client=android" --js-runtimes node --no-playlist${ytdlpCookieFlag()} --dump-json "${ytUrl}"`, { timeout: 30000 }, (err, stdout, stderr) => {
-            if (err) return reject(new Error(parseYtdlpError(stderr, err.message)));
-            resolve(stdout.trim());
-        });
-    });
+    const metaRaw = (await execYtdlpClientFallback(
+        (client) => `"${ytdlpBin}" --no-check-certificate${ytClientArg(client)} --js-runtimes node --no-playlist${ytdlpCookieFlag()} --dump-json "${ytUrl}"`,
+        30000
+    )).trim();
 
     const meta     = JSON.parse(metaRaw);
     const duration = meta.duration || 0;
@@ -256,13 +289,10 @@ async function handleYtmp3(hisoka, m, query, ctx) {
     const tmpFile     = path.join(process.cwd(), 'tmp', `ytmp3_${tmpId}.mp3`);
     const tmpTemplate = path.join(process.cwd(), 'tmp', `ytmp3_${tmpId}.%(ext)s`);
 
-    await new Promise((resolve, reject) => {
-        const cmd = `"${ytdlpBin}" --no-check-certificate --extractor-args "youtube:player_client=android" --js-runtimes node --no-playlist${ytdlpCookieFlag()} -x --audio-format mp3 --audio-quality 5 -o "${tmpTemplate}" "${ytUrl}"`;
-        exec(cmd, { timeout: 120000 }, (err, stdout, stderr) => {
-            if (err) return reject(new Error(parseYtdlpError(stderr, err.message)));
-            resolve();
-        });
-    });
+    await execYtdlpClientFallback(
+        (client) => `"${ytdlpBin}" --no-check-certificate${ytClientArg(client)} --js-runtimes node --no-playlist${ytdlpCookieFlag()} -x --audio-format mp3 --audio-quality 5 -o "${tmpTemplate}" "${ytUrl}"`,
+        120000
+    );
 
     const audioBuffer = fs.readFileSync(tmpFile);
 
@@ -308,12 +338,10 @@ async function handleYtmp4(hisoka, m, query, ctx) {
 
     const ytdlpBin = await ensureYtdlp(hisoka, m, tolak);
 
-    const metaRaw = await new Promise((resolve, reject) => {
-        exec(`"${ytdlpBin}" --no-check-certificate --extractor-args "youtube:player_client=android" --js-runtimes node --no-playlist${ytdlpCookieFlag()} --dump-json "${ytUrl}"`, { timeout: 30000 }, (err, stdout, stderr) => {
-            if (err) return reject(new Error(parseYtdlpError(stderr, err.message)));
-            resolve(stdout.trim());
-        });
-    });
+    const metaRaw = (await execYtdlpClientFallback(
+        (client) => `"${ytdlpBin}" --no-check-certificate${ytClientArg(client)} --js-runtimes node --no-playlist${ytdlpCookieFlag()} --dump-json "${ytUrl}"`,
+        30000
+    )).trim();
 
     const meta     = JSON.parse(metaRaw);
     const duration = meta.duration || 0;
@@ -372,14 +400,11 @@ async function handleYtmp4(hisoka, m, query, ctx) {
     const tmpFile     = path.join(process.cwd(), 'tmp', `ytmp4_${tmpId}.mp4`);
     const tmpTemplate = path.join(process.cwd(), 'tmp', `ytmp4_${tmpId}.%(ext)s`);
 
-    await new Promise((resolve, reject) => {
-        // Fallback /best di ujung selector: video vertikal/Shorts itu 360x640, jadi height-nya 640 dan best[height<=360] tidak cocok, sementara format video+audio terpisah tidak ada URL-nya karena eksperimen SABR-only YouTube — tanpa /best, yt-dlp menolak dengan "Requested format is not available" padahal format gabungan 18 (360p) tersedia.
-        const cmd = `"${ytdlpBin}" --no-check-certificate --extractor-args "youtube:player_client=android" --js-runtimes node --no-playlist${ytdlpCookieFlag()} -f "bestvideo[height<=360]+bestaudio/best[height<=360]/best" --merge-output-format mp4 --postprocessor-args "ffmpeg:-c:v libx264 -c:a aac -movflags +faststart -preset fast -crf 28" -o "${tmpTemplate}" "${ytUrl}"`;
-        exec(cmd, { timeout: 240000 }, (err, stdout, stderr) => {
-            if (err) return reject(new Error(parseYtdlpError(stderr, err.message)));
-            resolve();
-        });
-    });
+    // Fallback /best di ujung selector tetap dipertahankan karena video vertikal atau Shorts berukuran 360x640 sehingga height-nya 640 dan tidak cocok dengan best[height<=360], padahal format gabungan 18 tetap tersedia untuk diunduh.
+    await execYtdlpClientFallback(
+        (client) => `"${ytdlpBin}" --no-check-certificate${ytClientArg(client)} --js-runtimes node --no-playlist${ytdlpCookieFlag()} -f "bestvideo[height<=360]+bestaudio/best[height<=360]/best" --merge-output-format mp4 --postprocessor-args "ffmpeg:-c:v libx264 -c:a aac -movflags +faststart -preset fast -crf 28" -o "${tmpTemplate}" "${ytUrl}"`,
+        240000
+    );
 
     const videoBuffer = fs.readFileSync(tmpFile);
 

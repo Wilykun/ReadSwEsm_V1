@@ -123,11 +123,18 @@ async function handlePlayChoice({
                         const msg = String((err && err.message) || err || '').toLowerCase();
                         return msg.includes("sign in to confirm you're not a bot") || msg.includes('sign in to confirm');
                 }
+                // Eksperimen SABR-only YouTube bisa menyembunyikan semua format client android sehingga errornya berbunyi tidak ada format, dan keadaan itu diperlakukan sama seperti bot-check supaya fallback client berikutnya tetap dicoba.
+                function isYtRetryableError(err) {
+                        const msg = String((err && err.message) || err || '').toLowerCase();
+                        return isYtBotCheckError(err) || msg.includes('no video formats') || msg.includes('requested format is not available');
+                }
                 function buildYtBaseArgs(level) {
                         const _ct = path.join(process.cwd(), 'cookies.txt');
                         const cookieArgs = fs.existsSync(_ct) ? ['--cookies', _ct] : [];
-                        const client = level >= 2 ? 'ios' : 'android';
-                        const args = ['--no-check-certificate', '--extractor-args', `youtube:player_client=${client}`, '--js-runtimes', 'node', '--no-playlist'];
+                        // Level pertama memakai client android seperti sebelumnya, level kedua sengaja tanpa player_client karena client bawaan yt-dlp terbukti tetap mendapat format saat android disembunyikan, dan level terakhir memakai client ios sebagai cadangan pamungkas.
+                        const args = ['--no-check-certificate', '--js-runtimes', 'node', '--no-playlist'];
+                        if (level === 0) args.push('--extractor-args', 'youtube:player_client=android');
+                        if (level >= 2) args.push('--extractor-args', 'youtube:player_client=ios');
                         if (level >= 1) args.push('--impersonate', 'chrome');
                         return [...args, ...cookieArgs];
                 }
@@ -141,8 +148,8 @@ async function handlePlayChoice({
                                         return;
                                 } catch (e) {
                                         lastErr = e;
-                                        if (!isYtBotCheckError(e) || i === LEVELS.length - 1) throw e;
-                                        console.warn(`[YT-DLP] Bot-check terdeteksi, fallback ke level ${LEVELS[i + 1]}...`);
+                                        if (!isYtRetryableError(e) || i === LEVELS.length - 1) throw e;
+                                        console.warn(`[YT-DLP] Client ditolak atau format disembunyikan, fallback ke level ${LEVELS[i + 1]}...`);
                                 }
                         }
                         throw lastErr;
@@ -179,7 +186,7 @@ async function handlePlayChoice({
                         // (tanpa --write-thumbnail: thumbnail diurus terpisah agar tak bisa menggagalkan download)
                         _hbStart(`⏳ *_Mengunduh video..._*\n📌 *${pending.title}*`);
                         await ytdlpDownloadFallback(ytdlpBin, [
-                                '-f', 'bestvideo[height<=360]+bestaudio/best[height<=360]',
+                                '-f', 'bestvideo[height<=360]+bestaudio/best[height<=360]/best',
                                 '--merge-output-format', 'mp4',
                                 '--postprocessor-args', 'ffmpeg:-c:v libx264 -c:a aac -movflags +faststart -preset fast -crf 28',
                                 '-o', tmpTemplateV, pending.url,

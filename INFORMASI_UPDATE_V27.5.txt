@@ -7,9 +7,9 @@ _📅 Jumat, 23 Oktober 2026_
 ━━━━━━━━━━━━━━━━━━━━━━
 🤖 *WILY BOT* — `V27.5`
 ✨ *13 Fitur Baru*
-🐛 *19 Fix Bug*
+🐛 *21 Fix Bug*
 🛠️ *5 Fix Error*
-🚀 *17 Perubahan*
+🚀 *18 Perubahan*
 ⚠️ *1 Hapus Fitur*
 ━━━━━━━━━━━━━━━━━━━━━━
 ✨ *FITUR BARU*
@@ -218,6 +218,16 @@ _📅 Jumat, 23 Oktober 2026_
    • Fix: fetch di SEMUA_FITUR/anime/nekopoi.js kini retry + backoff (REST 10 dtk + 1 retry, direct 2x, Jina 3x, 429 jeda 10 dtk).
 > _Hasil: teruji sim on 5/5 + tombol asli 3/3 + fetch 4/4 dua kali + retry fault-injection 3/3; tes HP sesudah fix menunggu._
 
+20. *.play / .ytmp3 / .ytmp4 — Gagal Download ("No video formats found!")*
+   • Penyebab: yt-dlp lama 2026.10.26 kena eksperimen SABR-only YouTube — format client android disembunyikan ("missing a URL", issue yt-dlp#12482), jadi tidak ada format yang bisa diunduh dan ketiga perintah gagal serentak, padahal client bawaan yt-dlp masih mendapat daftar format.
+   • Fix: yt-dlp diperbarui ke 2026.12.06 (rilis GitHub 6 Des 2026) dan semua jalur YouTube kini punya fallback client bawaan — bila android ditolak atau formatnya disembunyikan ("No video formats" / "Requested format is not available"), percobaan diulang sekali tanpa player_client; selector `.play` video ditambah `/best` di ujungnya supaya Shorts vertikal tetap dapat format gabungan.
+> _Hasil: sim handler asli mode URL 6/6 PASS sesudah fix — .play video MP4 545.601 byte + voice note ogg/opus 115.059 byte, .ytmp3 MP3 120.621 byte, .ytmp4 MP4 545.601 byte; tes HP render tombol .play + upload media WA menunggu._
+
+21. *.fb — Lambat ~70 Detik (Terasa Tidak Work untuk Harian)*
+   • Penyebab: scraper lama menunggu jalur paling lambat (alwayscodex timeout 20 dtk) sebelum memilih hasil, lalu sesudah media dapat, rantai AI yang key-nya sudah 401 tetap retry puluhan detik sebelum caption fallback dipakai — total 58,7–69,8 dtk untuk satu reel.
+   • Fix: empat jalur kini di-race paralel — extractor Facebook yt-dlp 2026.12.06 (jalur baru, HD diutamakan) + alwayscodex + archive + chrome_ua — hasil HD pertama yang medianya valid (cek magic bytes) langsung dipakai, timeout tiap scraper dipangkas ke 12 dtk; key Gemini diprobe sekali (0,7 dtk) dan bila 401 AI dilewati langsung ke caption metadata, jadi bila key diganti yang valid AI jalan lagi otomatis.
+> _Hasil: sim handler asli 3/3 PASS — reel yang sama 58,7 → 6,9 dtk (diulang 6,5 dtk, MP4 HD 2.124.037 byte), URL /videos/ 8,2 dtk (MP4 HD 22.584.903 byte), URL tidak valid error jujur 12,0 dtk tanpa hang; video private/perlu login tetap tidak bisa, tes HP upload media menunggu._
+
 ━━━━━━━━━━━━━━━━━━━━━━
 🛠️ *FIX ERROR*
 ━━━━━━━━━━━━━━━━━━━━━━
@@ -342,6 +352,10 @@ _📅 Jumat, 23 Oktober 2026_
    • Perubahan perilaku: profil Windows kini WIN_HYBRID (server WA menolak WIN32 dengan 428 sejak ~30 Jun 2026 — kena profil Windows v2/v5/v9/v13); download media kini pakai host mmg.whatsapp.net (placeholder a.whatsapp.net diabaikan) — jalur yang dipakai .reacts add, .sticaudio, dan .antisticker (cek EXIF); konstanta versi WA Web naik ke 1056491763.
    • Catatan: default shouldSyncHistoryMessage 7.0.0 menolak sync FULL — dikembalikan ke () => true supaya status lama tetap masuk lewat history (lihat Bug #18).
 > _Hasil: Baileys 7.0.0 jalan stabil, bot ONLINE 315 commands._
+
+18. *yt-dlp — Cek Update Otomatis Seminggu Sekali (10 Des 2026)*
+   • Binary yt-dlp yang sudah ada kini dicek pembaruannya seminggu sekali lewat mekanisme update bawaan yt-dlp (stamp bin/.yt-dlp-update-check), supaya eksperimen YouTube yang mematahkan versi lama tidak kambuh diam-diam; kegagalan update tidak pernah menggagalkan perintah yang sedang jalan.
+> _Hasil: yt-dlp live 2026.12.06, cek update terjadwal otomatis._
 
 ━━━━━━━━━━━━━━━━━━━━━━
 ⚠️ *HAPUS FITUR*

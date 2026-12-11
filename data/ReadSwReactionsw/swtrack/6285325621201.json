@@ -21,7 +21,7 @@
       "participant": "41339228057676@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-12-08T04:55:34.269Z",
+    "updatedAt": "2026-12-08T10:43:24.801Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
@@ -40,7 +40,9 @@
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-12-08T04:55:34.269Z"
+    "processedAt": "2026-12-08T04:55:34.269Z",
+    "deleted": true,
+    "deletedAt": "2026-12-08T10:43:24.801Z"
   },
   "d0ef5d1f-35f1-4ff1-8798-ee3f9b6e10bf": {
     "id": "d0ef5d1f-35f1-4ff1-8798-ee3f9b6e10bf",
@@ -84,5 +86,95 @@
       }
     ],
     "processedAt": "2026-12-08T04:55:30.306Z"
+  },
+  "ACEE75002CFE53CBB9554A4EDBAA5414": {
+    "id": "ACEE75002CFE53CBB9554A4EDBAA5414",
+    "sender": "6285325621201@s.whatsapp.net",
+    "name": "Nurmila Harli",
+    "type": "extendedTextMessage",
+    "arrivedAt": "2026-12-08T15:57:40.096Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🐋",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6285325621201",
+    "resolvedPn": "6285325621201@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6285325621201@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACEE75002CFE53CBB9554A4EDBAA5414",
+      "participant": "41339228057676@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-12-09T14:18:37.761Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285325621201@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACEE75002CFE53CBB9554A4EDBAA5414",
+        "participant": "41339228057676@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285325621201@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACEE75002CFE53CBB9554A4EDBAA5414",
+        "participant": "6285325621201@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-12-08T15:57:46.647Z",
+    "deleted": true,
+    "deletedAt": "2026-12-09T14:18:37.761Z"
+  },
+  "AC5B10EBFC7615265E08C1A04E3E3164": {
+    "id": "AC5B10EBFC7615265E08C1A04E3E3164",
+    "sender": "6285325621201@s.whatsapp.net",
+    "name": "Nurmila Harli",
+    "type": "videoMessage",
+    "arrivedAt": "2026-12-09T01:37:55.920Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🐟",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6285325621201",
+    "resolvedPn": "6285325621201@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6285325621201@s.whatsapp.net",
+      "fromMe": false,
+      "id": "AC5B10EBFC7615265E08C1A04E3E3164",
+      "participant": "41339228057676@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-12-09T14:18:37.625Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285325621201@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC5B10EBFC7615265E08C1A04E3E3164",
+        "participant": "41339228057676@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285325621201@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC5B10EBFC7615265E08C1A04E3E3164",
+        "participant": "6285325621201@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-12-09T01:38:15.433Z",
+    "deleted": true,
+    "deletedAt": "2026-12-09T14:18:37.625Z"
   }
 }

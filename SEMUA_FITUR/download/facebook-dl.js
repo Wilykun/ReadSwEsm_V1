@@ -61,6 +61,41 @@ async function geminiOfficial(parts, model = 'gemini-2.5-flash') {
     return (j?.candidates?.[0]?.content?.parts || []).map(p => p?.text || '').join('').trim();
 }
 
+// Key yang sudah ditolak server tidak akan hidup lagi dalam sejam, jadi statusnya diingat supaya rantai AI yang pasti gagal tidak menahan pengiriman media puluhan detik di setiap pemakaian .fb.
+let geminiKeyState = { key: '', valid: null, until: 0 };
+async function geminiKeyValid() {
+    const key = getGeminiApiKey();
+    if (!key) return false;
+    if (geminiKeyState.key === key && geminiKeyState.valid !== null && Date.now() < geminiKeyState.until) {
+        return geminiKeyState.valid;
+    }
+    try {
+        const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash', {
+            headers: { 'x-goog-api-key': key },
+            signal: AbortSignal.timeout(8000),
+        });
+        const valid = res.ok;
+        geminiKeyState = { key, valid, until: Date.now() + (valid ? 10 : 60) * 60 * 1000 };
+        if (!valid) console.log(`[FB] Gemini API key ditolak (HTTP ${res.status}), AI dilewati dan caption memakai metadata`);
+        return valid;
+    } catch (_) {
+        geminiKeyState = { key, valid: false, until: Date.now() + 5 * 60 * 1000 };
+        return false;
+    }
+}
+
+function markGeminiKeyDead() {
+    geminiKeyState = { key: getGeminiApiKey(), valid: false, until: Date.now() + 60 * 60 * 1000 };
+}
+
+// Batas waktu untuk jalur AI lama supaya kegagalan provider tidak pernah menahan media lebih lama dari batas ini.
+function withTimeout(promise, ms, fallback) {
+    return Promise.race([
+        Promise.resolve(promise).catch(() => fallback),
+        new Promise(resolve => setTimeout(() => resolve(fallback), ms)),
+    ]);
+}
+
 // ── Analisis FRAME VIDEO via API resmi ───────────────────────────────────────
 // Unduh video (maks 45MB) → ekstrak 5 frame (ffmpeg) → kirim multi-image ke
 // Gemini. Jauh lebih akurat daripada analisis thumbnail saja. Gagal di titik
@@ -123,7 +158,7 @@ async function fetchAlwayscodexFb(url) {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ url, type: 'vidio' }),
-            signal: AbortSignal.timeout(20000),
+            signal: AbortSignal.timeout(12000),
         });
         if (!res.ok) return null;
         const json = await res.json();
@@ -160,7 +195,7 @@ async function fetchAlwayscodexFb(url) {
 async function fetchArchiveFb(url) {
     try {
         const apiUrl = `https://archive.lick.eu.org/api/download/facebook?url=${encodeURIComponent(url)}`;
-        const res = await fetch(apiUrl, { signal: AbortSignal.timeout(20000) });
+        const res = await fetch(apiUrl, { signal: AbortSignal.timeout(12000) });
         if (!res.ok) return null;
         const data = await res.json();
         if (!data?.status || !data?.result?.media?.length) return null;
@@ -206,7 +241,7 @@ async function fetchChromeUAFb(url) {
                 'sec-fetch-mode' : 'navigate',
                 'sec-fetch-site' : 'none',
             },
-            timeout: 20000,
+            timeout: 12000,
         });
         const cleaned = pageData.replace(/&quot;/g, '"').replace(/&amp;/g, '&');
         const hdMatch  = cleaned.match(/"browser_native_hd_url":"([^"]+)"/) || cleaned.match(/"playable_url_quality_hd":"([^"]+)"/);
@@ -226,6 +261,88 @@ async function fetchChromeUAFb(url) {
         console.log('[FB] chrome UA fallback failed:', e.message);
         return null;
     }
+}
+
+// ── Jalur yt-dlp: extractor Facebook bawaan binary yang sama dengan .ytmp3 ───
+// Flag tanpa cek sertifikat mengikuti jalur YouTube bot karena egress VM melewati proxy yang mengintercept TLS, dan format hd atau sd dipilih karena keduanya sudah berisi video beserta audionya dalam satu berkas.
+async function fetchYtdlpFb(url) {
+    try {
+        const bin = fs.existsSync(path.join(process.cwd(), 'bin', 'yt-dlp'))
+            ? path.join(process.cwd(), 'bin', 'yt-dlp') : 'yt-dlp';
+        const out = await runFile(bin, ['--no-check-certificate', '--no-warnings', '--no-playlist', '-J', url], 15000);
+        const data = JSON.parse(out);
+        const formats = Array.isArray(data?.formats) ? data.formats.filter(f => f?.url) : [];
+        const progressive = formats.filter(f => f.format_id === 'hd' || f.format_id === 'sd');
+        const combined = formats
+            .filter(f => f.vcodec && f.vcodec !== 'none' && f.acodec && f.acodec !== 'none')
+            .sort((a, b) => (b.height || 0) - (a.height || 0));
+        const best = progressive.find(f => f.format_id === 'hd') || combined[0] || progressive[0];
+        if (!best?.url) return null;
+        return {
+            url      : best.url,
+            quality  : best.format_id === 'hd' || (best.height || 0) >= 480 ? 'HD' : 'SD',
+            isHD     : best.format_id === 'hd' || (best.height || 0) >= 480,
+            isVideo  : true,
+            title    : data.title || '',
+            description: data.description || '',
+            thumbnail: data.thumbnail || null,
+            _source  : 'yt-dlp',
+        };
+    } catch (e) {
+        console.log('[FB] yt-dlp failed:', String(e?.message || e).slice(0, 160));
+        return null;
+    }
+}
+
+// URL hasil scraper dicek sekilas dari potongan awal berkasnya supaya tautan yang ternyata halaman HTML tidak ikut terkirim sebagai video, tetapi kegagalan jaringan saat pengecekan tidak membuang hasil yang mungkin sebenarnya sehat.
+async function validateFbMedia(result) {
+    if (!result?.url) return null;
+    try {
+        const res = await fetch(result.url, {
+            headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0', 'Referer': 'https://www.facebook.com/', Range: 'bytes=0-2047' },
+            signal: AbortSignal.timeout(6000),
+        });
+        if (!res.ok) return null;
+        const buf = Buffer.from(await res.arrayBuffer());
+        const isMp4 = buf.subarray(4, 8).toString('latin1') === 'ftyp';
+        const isImage = (buf[0] === 0xff && buf[1] === 0xd8) || buf.subarray(0, 4).toString('hex') === '89504e47'
+            || (buf.subarray(0, 4).toString('latin1') === 'RIFF' && buf.subarray(8, 12).toString('latin1') === 'WEBP');
+        return (result.isVideo === false ? isImage : isMp4) ? result : null;
+    } catch (_) {
+        return result;
+    }
+}
+
+// Semua scraper jalan bersamaan dan hasil HD pertama langsung dipakai, sedangkan hasil SD pertama diberi waktu tunggu singkat untuk memberi kesempatan jalur HD yang hampir selesai supaya kualitas tidak turun hanya karena selisih sepersekian detik.
+function raceFbScrapers(tasks) {
+    return new Promise(resolve => {
+        let pending = tasks.length;
+        let best = null;
+        let graceTimer = null;
+        let done = false;
+        const finish = value => {
+            if (done) return;
+            done = true;
+            if (graceTimer) clearTimeout(graceTimer);
+            resolve(value);
+        };
+        for (const task of tasks) {
+            Promise.resolve(task).then(result => {
+                if (done) return;
+                if (result?.url) {
+                    if (result.isHD) return finish(result);
+                    if (!best) {
+                        best = result;
+                        graceTimer = setTimeout(() => finish(best), 3000);
+                    }
+                }
+                if (--pending === 0) finish(best);
+            }, () => {
+                if (--pending === 0) finish(best);
+            });
+        }
+        if (!tasks.length) finish(null);
+    });
 }
 
 async function handleFacebookDl(hisoka, m, query, ctx) {
@@ -258,49 +375,31 @@ async function handleFacebookDl(hisoka, m, query, ctx) {
     const isStory = fbUrl.includes('/stories/') || fbUrl.includes('story.php') || fbUrl.includes('/story/');
     const isReel  = fbUrl.includes('/reel/');
 
-    // ── Fetch semua sumber paralel ────────────────────────────────────────────
-    const [acResult, archiveResult, metaHtmlResult] = await Promise.allSettled([
-        fetchAlwayscodexFb(fbUrl),
-        fetchArchiveFb(fbUrl),
-        // Fetch meta HTML untuk og: tags (caption)
-        (async () => {
-            const axios = (await import('axios')).default;
-            const { data } = await axios.get(fbUrl, {
-                maxRedirects: 10,
-                headers: {
-                    'User-Agent'     : 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)',
-                    'Accept-Language': 'id-ID,id;q=0.9,en;q=0.8',
-                },
-                timeout: 15000,
-            });
-            return data;
-        })(),
+    // Metadata halaman dan pemeriksaan key AI berjalan bersamaan dengan race scraper supaya tidak ada tahap yang menunggu tahap lain yang sebenarnya bisa dikerjakan pada saat yang sama.
+    const metaHtmlPromise = (async () => {
+        const axios = (await import('axios')).default;
+        const { data } = await axios.get(fbUrl, {
+            maxRedirects: 10,
+            headers: {
+                'User-Agent'     : 'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)',
+                'Accept-Language': 'id-ID,id;q=0.9,en;q=0.8',
+            },
+            timeout: 10000,
+        });
+        return data;
+    })().catch(() => '');
+    const aiUsablePromise = geminiKeyValid();
+
+    const mediaData = await raceFbScrapers([
+        fetchYtdlpFb(fbUrl).then(validateFbMedia),
+        fetchAlwayscodexFb(fbUrl).then(validateFbMedia),
+        fetchArchiveFb(fbUrl).then(validateFbMedia),
+        fetchChromeUAFb(fbUrl).then(validateFbMedia),
     ]);
+    if (mediaData?.url) console.log(`[FB] ✅ Scraper: ${mediaData._source || 'unknown'} (${mediaData.quality || 'SD'})`);
 
-    // ── Prioritas: alwayscodex → archive → chrome UA ──────────────────────────
-    let mediaData = null;
-
-    const acData = acResult.status === 'fulfilled' ? acResult.value : null;
-    if (acData?.url) {
-        mediaData = acData;
-        console.log('[FB] ✅ Scraper: alwayscodex');
-    }
-
-    if (!mediaData) {
-        const archiveData = archiveResult.status === 'fulfilled' ? archiveResult.value : null;
-        if (archiveData?.url) {
-            mediaData = archiveData;
-            console.log('[FB] ✅ Scraper: archive (fallback)');
-        }
-    }
-
-    if (!mediaData) {
-        // Chrome UA: jalan sequential (butuh network call baru, tidak bisa di-paralel awal)
-        mediaData = await fetchChromeUAFb(fbUrl);
-        if (mediaData) console.log('[FB] ✅ Scraper: chrome_ua (fallback)');
-    }
-
-    const metaHtml = metaHtmlResult.status === 'fulfilled' ? metaHtmlResult.value || '' : '';
+    const metaHtml = await withTimeout(metaHtmlPromise, 5000, '');
+    const aiUsable = await aiUsablePromise;
 
     if (!mediaData?.url) {
         await m.reply({ edit: loadingMsg.key, text: '❌ Gagal mengunduh. Video/story mungkin private, perlu login, atau link tidak valid.' });
@@ -313,26 +412,27 @@ async function handleFacebookDl(hisoka, m, query, ctx) {
     const rawApiTitle = mediaData.title || '';
     const isApiTitleId = /^\d+$/.test(rawApiTitle.trim()) || /^(video|reel|story)\s+\d{5,}$/i.test(rawApiTitle.trim());
     const isGenericApiTitle = /^facebook(?:\s+video)?(?:\.\.\.|…)?$/i.test(rawApiTitle.trim());
-    const pageTitle   = (!isApiTitleId && !isGenericApiTitle && rawApiTitle) ? rawApiTitle : (parsedMeta.pageTitle || '');
+    const isStatsApiTitle = /\b(?:views|tayangan|reactions|tanggapan)\b/i.test(rawApiTitle);
+    const pageTitle   = parsedMeta.pageTitle || ((!isApiTitleId && !isGenericApiTitle && !isStatsApiTitle && rawApiTitle) ? rawApiTitle : '');
     const mediaType   = isStory ? 'story' : isReel ? 'reel' : parsedMeta.mediaType || 'video';
     const views       = parsedMeta.views || '';
     const likes       = parsedMeta.likes  || '';
     const quality     = mediaData.quality || '';
     const hashtags    = parsedMeta.hashtags || [];
-    const description = parsedMeta.description || '';
+    const description = parsedMeta.description || mediaData.description || '';
 
-    await m.reply({ edit: loadingMsg.key, text: '✅ Berhasil! Menganalisis konten...' });
+    if (aiUsable) await m.reply({ edit: loadingMsg.key, text: '✅ Berhasil! Menganalisis konten...' });
 
     // ── Gemini vision ─────────────────────────────────────────────────────────
     // Prioritas tertinggi: analisis 5 FRAME VIDEO via API resmi (paling akurat —
     // membaca isi videonya, bukan cuma sampul). Gagal → analisis thumbnail.
     let fbVisualDesc = '';
-    if (mediaData.isVideo !== false && mediaData.url) {
+    if (aiUsable && mediaData.isVideo !== false && mediaData.url) {
         try { fbVisualDesc = await analyzeFbVideoFrames(mediaData.url, buildFbVideoFramesPrompt()); }
         catch (_) {}
     }
     const thumbUrl = mediaData.thumbnail || null;
-    if (!fbVisualDesc && thumbUrl) {
+    if (aiUsable && !fbVisualDesc && thumbUrl) {
         try {
             const { default: axiosLib } = await import('axios');
             const thumbRes = await axiosLib.get(thumbUrl, {
@@ -357,9 +457,7 @@ async function handleFacebookDl(hisoka, m, query, ctx) {
                 }
                 // Prioritas 2: jalur lama (scraper ctx) bila API resmi tak ada/gagal.
                 if (!fbVisualDesc && gemini?.askWithImage) {
-                    try {
-                        fbVisualDesc = await gemini.askWithImage(buildFbVisionPrompt(), thumbBuf, mimeThumb);
-                    } catch (_) {}
+                    fbVisualDesc = await withTimeout(gemini.askWithImage(buildFbVisionPrompt(), thumbBuf, mimeThumb), 12000, '') || '';
                 }
             }
         } catch (_) {}
@@ -374,7 +472,7 @@ async function handleFacebookDl(hisoka, m, query, ctx) {
 
     // Prioritas 1: API resmi (key di config.json) — caption full AI.
     let captionDone = false;
-    if (getGeminiApiKey()) {
+    if (aiUsable) {
         try {
             const aiCaption = await geminiOfficial([{ text: captionPrompt }]);
             if (aiCaption) {
@@ -383,18 +481,15 @@ async function handleFacebookDl(hisoka, m, query, ctx) {
                 console.log('[FB] Caption: Gemini API resmi (config)');
             }
         } catch (e) {
-            console.warn('[FB] Caption API resmi gagal, fallback rantai lama:', e?.message || e);
+            if (/HTTP 40[13]/.test(e?.message || '')) markGeminiKeyDead();
+            console.warn('[FB] Caption API resmi gagal:', e?.message || e);
         }
     }
 
-    // Prioritas 2: rantai lama (Ish Chat / Gemini scraper).
-    if (!captionDone && captionAi?.ask) {
-        try {
-            const aiCaption = await captionAi.ask(captionPrompt);
-            if (aiCaption?.trim()) finalCaption = aiCaption.trim();
-        } catch (e) {
-            console.warn('[FB] Caption AI gagal; memakai caption fallback:', e?.message || e);
-        }
+    // Rantai lama hanya dicoba bila key resmi terbukti hidup dan dibatasi waktunya, karena rantai itu sendiri sudah lama kena 401 dan retry-nya adalah penyumbang terbesar kelambatan .fb.
+    if (aiUsable && !captionDone && captionAi?.ask) {
+        const aiCaption = await withTimeout(captionAi.ask(captionPrompt), 12000, null);
+        if (aiCaption?.trim()) finalCaption = aiCaption.trim();
     }
 
     // ── Kirim video ────────────────────────────────────────────────────────────

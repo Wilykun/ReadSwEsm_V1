@@ -41,5 +41,48 @@
       }
     ],
     "processedAt": "2026-12-08T04:54:48.232Z"
+  },
+  "ACF6083D9E84AE1A98BD80366282CD8A": {
+    "id": "ACF6083D9E84AE1A98BD80366282CD8A",
+    "sender": "62895323007900@s.whatsapp.net",
+    "name": "M. Faza An'Im Azkiya XI-I",
+    "type": "extendedTextMessage",
+    "arrivedAt": "2026-12-09T05:00:32.360Z",
+    "read": true,
+    "reacted": true,
+    "reactionExpected": true,
+    "emoji": "🐟",
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "62895323007900",
+    "resolvedPn": "62895323007900@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "62895323007900@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACF6083D9E84AE1A98BD80366282CD8A",
+      "participant": "184151135252580@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-12-09T05:00:43.579Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "62895323007900@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACF6083D9E84AE1A98BD80366282CD8A",
+        "participant": "184151135252580@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "62895323007900@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACF6083D9E84AE1A98BD80366282CD8A",
+        "participant": "62895323007900@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-12-09T05:00:43.579Z"
   }
 }
